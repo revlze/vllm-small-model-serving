@@ -1,0 +1,22 @@
+{
+ "qwen25-05b": {
+  "path": "/workspace/speed-screen-cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775",
+  "safetensors_bytes": {
+   "model.safetensors": 988097824
+  }
+ },
+ "qwen3-4b-2507": {
+  "path": "/workspace/speed-screen-cache/huggingface/hub/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+  "safetensors_bytes": {
+   "model-00001-of-00003.safetensors": 3957900840,
+   "model-00002-of-00003.safetensors": 3987450520,
+   "model-00003-of-00003.safetensors": 99630640
+  }
+ },
+ "smollm2-135m": {
+  "path": "/workspace/speed-screen-cache/huggingface/hub/models--HuggingFaceTB--SmolLM2-135M-Instruct/snapshots/12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "safetensors_bytes": {
+   "model.safetensors": 269060552
+  }
+ }
+}

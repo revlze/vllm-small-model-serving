@@ -1,0 +1,272 @@
+{
+  "schema": "llmsm-speed-screen-v1",
+  "purpose": "Round07 model/server speed screen on RTX 5070 Ti. Untrained base checkpoints: decode speed with ignore_eos does not depend on weight values. No quality, canary or judge pass is measured.",
+  "seed": 20261115,
+  "runtime": {
+    "python": "3.12.14",
+    "uv": "0.12.19"
+  },
+  "judge_emulation_env": {
+    "VLLM_USE_V2_MODEL_RUNNER": "0",
+    "VLLM_USE_FLASHINFER_SAMPLER": "0"
+  },
+  "judge_emulation_note": "The judge runs under WSL2 (round-06-thresholds.json platform), where the reference serve.sh forces the V1 model runner and the non-FlashInfer sampler. The screen forces the same two variables on native Linux. WSL2 virtualization overhead itself is not reproduced.",
+  "serving": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "served_model_name": "submission",
+    "base_args": [
+      "--dtype",
+      "float16",
+      "--max-model-len",
+      "4096",
+      "--max-num-seqs",
+      "64",
+      "--max-num-batched-tokens",
+      "2048",
+      "--gpu-memory-utilization",
+      "0.90",
+      "--generation-config",
+      "vllm",
+      "--seed",
+      "20261115"
+    ],
+    "startup_timeout_s": 900
+  },
+  "models": {
+    "qwen35-08b": {
+      "repo_id": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "args": [
+        "--language-model-only",
+        "--default-chat-template-kwargs",
+        "{\"enable_thinking\":false}"
+      ],
+      "note": "Same architecture as somepatt round03 checkpoint (judge S 6315.7 in Round06): calibration control"
+    },
+    "qwen3-06b": {
+      "repo_id": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "args": [
+        "--default-chat-template-kwargs",
+        "{\"enable_thinking\":false}"
+      ]
+    },
+    "qwen25-05b": {
+      "repo_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "args": []
+    },
+    "lfm2-350m": {
+      "repo_id": "LiquidAI/LFM2-350M",
+      "revision": "f37d3f5c8c5484bc01dad379a595cf4c68c4e70e",
+      "args": [],
+      "note": "LFM Open License v1.0, open weights"
+    },
+    "smollm2-360m": {
+      "repo_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "args": []
+    },
+    "smollm2-135m": {
+      "repo_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "args": []
+    }
+  },
+  "profiles": {
+    "base": {
+      "args": [],
+      "env": {}
+    },
+    "si8": {
+      "args": [
+        "--stream-interval",
+        "8"
+      ],
+      "env": {}
+    },
+    "api4": {
+      "args": [
+        "--api-server-count",
+        "4"
+      ],
+      "env": {}
+    },
+    "si8-api4": {
+      "args": [
+        "--stream-interval",
+        "8",
+        "--api-server-count",
+        "4"
+      ],
+      "env": {}
+    },
+    "rust": {
+      "args": [],
+      "env": {
+        "VLLM_USE_RUST_FRONTEND": "1"
+      }
+    },
+    "bf16": {
+      "args": [
+        "--dtype",
+        "bfloat16"
+      ],
+      "env": {}
+    },
+    "mnbt8k": {
+      "args": [
+        "--max-num-batched-tokens",
+        "8192"
+      ],
+      "env": {}
+    }
+  },
+  "matrix": [
+    [
+      "qwen35-08b",
+      "base"
+    ],
+    [
+      "qwen35-08b",
+      "bf16"
+    ],
+    [
+      "lfm2-350m",
+      "base"
+    ],
+    [
+      "lfm2-350m",
+      "rust"
+    ],
+    [
+      "lfm2-350m",
+      "si8"
+    ],
+    [
+      "lfm2-350m",
+      "api4"
+    ],
+    [
+      "lfm2-350m",
+      "si8-api4"
+    ],
+    [
+      "lfm2-350m",
+      "mnbt8k"
+    ],
+    [
+      "smollm2-135m",
+      "base"
+    ],
+    [
+      "smollm2-135m",
+      "rust"
+    ],
+    [
+      "smollm2-135m",
+      "si8"
+    ],
+    [
+      "smollm2-135m",
+      "api4"
+    ],
+    [
+      "smollm2-135m",
+      "si8-api4"
+    ],
+    [
+      "smollm2-135m",
+      "mnbt8k"
+    ],
+    [
+      "qwen25-05b",
+      "base"
+    ],
+    [
+      "qwen25-05b",
+      "rust"
+    ],
+    [
+      "qwen25-05b",
+      "si8"
+    ],
+    [
+      "qwen25-05b",
+      "api4"
+    ],
+    [
+      "qwen25-05b",
+      "si8-api4"
+    ],
+    [
+      "qwen25-05b",
+      "mnbt8k"
+    ],
+    [
+      "smollm2-360m",
+      "base"
+    ],
+    [
+      "smollm2-360m",
+      "rust"
+    ],
+    [
+      "smollm2-360m",
+      "si8"
+    ],
+    [
+      "smollm2-360m",
+      "api4"
+    ],
+    [
+      "smollm2-360m",
+      "si8-api4"
+    ],
+    [
+      "smollm2-360m",
+      "mnbt8k"
+    ]
+  ],
+  "confirm_top": 3,
+  "load": {
+    "concurrencies": [
+      32,
+      64
+    ],
+    "duration_s": 30,
+    "request_timeout_s": 120,
+    "process_timeout_s": 240,
+    "output_tokens": 256,
+    "screen_data": "bundle/load/pool-a.jsonl",
+    "confirm_data": "bundle/load/pool-b.jsonl",
+    "guidellm": "0.7.4",
+    "prompt_tokenizer": "Qwen/Qwen2.5-3B-Instruct@aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "protocol_note": "Judge: GuideLLM, ~512-token natural-text prompts, up to 256 output tokens, c32 and c64, S=sqrt(tok/s32*tok/s64). Secret seed, exact request counts and gateway are unknown; this is a proxy.",
+    "pool_note": "v1 used 1024 prompts; fast models exhausted them before the 30 s window ended and GuideLLM divided by the full window. v2: 4060 unique 512-token windows per pool (4 frozen round04 sets, deduplicated)."
+  },
+  "sanity_prompt": "Write two sentences about the sea.",
+  "sanity_max_tokens": 48,
+  "profiles_note": "rust = experimental Rust OpenAI frontend shipped in the pinned vLLM 0.29.0 wheel (vllm/vllm-rs). v1 showed it rejects --stream-interval (invalid value in its config parse), so rust-si8 was removed.",
+  "schema_version": 2,
+  "canary": {
+    "profiles": [
+      "base",
+      "bf16"
+    ],
+    "max_tokens": 256,
+    "background_streams": 56,
+    "prompts": [
+      "Explain step by step how to compute the area of a triangle with base 7 and height 4.",
+      "Write a short story about a lighthouse keeper who finds a message in a bottle.",
+      "List five practical tips for learning a new programming language and explain each one.",
+      "Describe the water cycle to a ten-year-old student in detail.",
+      "A train travels 180 km in 2.5 hours. What is its average speed? Show your reasoning.",
+      "Compare cats and dogs as pets, covering cost, time, space and personality.",
+      "Write a formal email asking a professor for an extension on a project deadline.",
+      "Summarize the main causes of the French Revolution."
+    ],
+    "note": "Proxy for the judge canary (paired similarity >= 0.8, metric unknown): the same 8 greedy prompts idle (sequential) versus under 56 background streams; difflib SequenceMatcher(autojunk=False) ratio. Untrained weights: only indicates batch-variance of the architecture/kernels."
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "items": 200,
+ "metric": "prompt_level_strict_acc,none",
+ "seconds": 20.6,
+ "value": 0.735
+}

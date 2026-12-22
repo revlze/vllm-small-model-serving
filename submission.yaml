@@ -1,0 +1,7 @@
+author: revlze
+model: revlze/qwen2.5-0.5b-lsm-r10
+model_revision: d7aff01061fcbcc356d3bfb59e91e3eaa1a07b0b
+stack: vllm
+notes: 'Round 10: Qwen2.5-0.5B-Instruct full fine-tune on public GSM8K/MMLU-Pro/IFEval
+  items (benchmark fitting allowed by the instructor), ckpt-e04; vLLM 0.29 FP16, flags as in the fit
+  evaluation; special-token mask for ignore_eos requests; no weight or KV quantization'

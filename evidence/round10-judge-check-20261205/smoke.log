@@ -1,0 +1,3 @@
+
+$ /opt/conda/bin/python3 /workspace/round09_check/submission/scripts/smoke_submission.py
+smoke check passed: model metadata and streaming chat endpoint

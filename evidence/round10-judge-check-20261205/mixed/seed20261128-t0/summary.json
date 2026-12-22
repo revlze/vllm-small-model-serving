@@ -1,0 +1,86 @@
+{
+ "seed": 20261128,
+ "temperature": 0.0,
+ "policy": {
+  "concurrency": 64,
+  "window_s": 60,
+  "warmup_s": 10,
+  "request_timeout_s": 45,
+  "prompt_lengths": [
+   512,
+   1536
+  ],
+  "prompt_weights": [
+   3,
+   1
+  ],
+  "min_long_attempts": 128,
+  "output_tokens": 256,
+  "min_visible_tokens": 243,
+  "min_visible_share": 0.9,
+  "max_ttft_ms": 800,
+  "max_tpot_ms": 30,
+  "min_slo_share": 0.75,
+  "full_credit_goodput": 12,
+  "max_error_rate": 0.01
+ },
+ "thresholds_schema": "round10-thresholds-v6",
+ "attempts": 2112,
+ "completed_in_window": 2112,
+ "error_rate": 0.0,
+ "per_length": {
+  "512": {
+   "attempts": 1584,
+   "errors": 0,
+   "slo_share": {
+    "model_retok": 0.9993686868686869,
+    "common_retok": 0.9993686868686869
+   },
+   "visible_share": {
+    "model_retok": 0.9993686868686869,
+    "common_retok": 0.9993686868686869
+   },
+   "ttft_p95_ms": 545.843635,
+   "tpot_p95_ms": 6.551975462745097
+  },
+  "1536": {
+   "attempts": 528,
+   "errors": 0,
+   "slo_share": {
+    "model_retok": 0.9981060606060606,
+    "common_retok": 0.9981060606060606
+   },
+   "visible_share": {
+    "model_retok": 0.9981060606060606,
+    "common_retok": 0.9981060606060606
+   },
+   "ttft_p95_ms": 547.714859,
+   "tpot_p95_ms": 6.498081314960631
+  }
+ },
+ "verdicts": {
+  "model_retok": {
+   "goodput": 35.166666666666664,
+   "checks": {
+    "visible_share": true,
+    "slo_share": true,
+    "error_rate": true,
+    "long_attempts": true,
+    "goodput": true
+   },
+   "passed": true
+  },
+  "common_retok": {
+   "goodput": 35.166666666666664,
+   "checks": {
+    "visible_share": true,
+    "slo_share": true,
+    "error_rate": true,
+    "long_attempts": true,
+    "goodput": true
+   },
+   "passed": true
+  }
+ },
+ "errors_sample": []
+}

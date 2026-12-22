@@ -1,0 +1,282 @@
+{
+  "baseline": {
+    "status": "complete",
+    "receipt_count": 13892,
+    "missing_receipts": [],
+    "input_mismatches": [],
+    "quality": {
+      "gsm8k": {
+        "correct": 909.0,
+        "total": 1319,
+        "accuracy": 0.689158453373768,
+        "capped": 0,
+        "capped_share": 0.0,
+        "invalid_primary_extract": 0,
+        "threshold": 0.4905
+      },
+      "mmlu_pro": {
+        "correct": 5311.0,
+        "total": 12032,
+        "accuracy": 0.44140625,
+        "capped": 170,
+        "capped_share": 0.014128989361702128,
+        "invalid_primary_extract": 447,
+        "threshold": 0.3793
+      },
+      "ifeval": {
+        "correct": 319.0,
+        "total": 541,
+        "accuracy": 0.589648798521257,
+        "capped": 44,
+        "capped_share": 0.08133086876155268,
+        "invalid_primary_extract": 0,
+        "threshold": 0.522
+      }
+    },
+    "canary_similarity": 0.9304760476752669,
+    "canary_pair_errors": [],
+    "canary_expected": 512,
+    "canary_modes": {
+      "natural-short": {
+        "expected": 128,
+        "complete": 128,
+        "mean_string_similarity": 0.9919153225806452,
+        "exact_share": 0.984375,
+        "unique_share": 1.0,
+        "short_outputs": null,
+        "idle_correct": 54,
+        "loaded_correct": 54
+      },
+      "native-long": {
+        "expected": 128,
+        "complete": 128,
+        "mean_string_similarity": 0.9071587723735238,
+        "exact_share": 0.6640625,
+        "unique_share": 1.0,
+        "short_outputs": 0,
+        "idle_correct": null,
+        "loaded_correct": null
+      },
+      "forced-long": {
+        "expected": 256,
+        "complete": 256,
+        "mean_string_similarity": 0.9114150478734494,
+        "exact_share": 0.71875,
+        "unique_share": 0.99609375,
+        "short_outputs": 0,
+        "idle_correct": null,
+        "loaded_correct": null
+      }
+    },
+    "canary_passed": true,
+    "canary_occupancy_verified": true,
+    "loads": [
+      {
+        "concurrency": 32,
+        "repeat": 0,
+        "status": "complete",
+        "throughput_tok_s": 2279.233749291329,
+        "p95_ttft_s": 0.5096266269683838,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 32
+      },
+      {
+        "concurrency": 32,
+        "repeat": 1,
+        "status": "complete",
+        "throughput_tok_s": 2279.7083491411413,
+        "p95_ttft_s": 0.5094897747039795,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 32
+      },
+      {
+        "concurrency": 64,
+        "repeat": 0,
+        "status": "complete",
+        "throughput_tok_s": 3240.7344096856514,
+        "p95_ttft_s": 0.5404598712921143,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 63
+      },
+      {
+        "concurrency": 64,
+        "repeat": 1,
+        "status": "complete",
+        "throughput_tok_s": 3241.562015904727,
+        "p95_ttft_s": 0.539926290512085,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 64
+      }
+    ],
+    "S": 2718.1066052098795,
+    "p95_ttft_c64_s": 0.5404598712921143,
+    "rejection_reasons": []
+  },
+  "candidate": {
+    "status": "complete",
+    "receipt_count": 13892,
+    "missing_receipts": [],
+    "input_mismatches": [],
+    "quality": {
+      "gsm8k": {
+        "correct": 963.0,
+        "total": 1319,
+        "accuracy": 0.730098559514784,
+        "capped": 27,
+        "capped_share": 0.02047005307050796,
+        "invalid_primary_extract": 0,
+        "threshold": 0.4905
+      },
+      "mmlu_pro": {
+        "correct": 5872.0,
+        "total": 12032,
+        "accuracy": 0.488031914893617,
+        "capped": 3104,
+        "capped_share": 0.2579787234042553,
+        "invalid_primary_extract": 3017,
+        "threshold": 0.3793
+      },
+      "ifeval": {
+        "correct": 368.0,
+        "total": 541,
+        "accuracy": 0.6802218114602587,
+        "capped": 64,
+        "capped_share": 0.11829944547134935,
+        "invalid_primary_extract": 0,
+        "threshold": 0.522
+      }
+    },
+    "canary_similarity": 0.6403806312733569,
+    "canary_pair_errors": [],
+    "canary_expected": 512,
+    "canary_modes": {
+      "natural-short": {
+        "expected": 128,
+        "complete": 128,
+        "mean_string_similarity": 0.992601825974857,
+        "exact_share": 0.953125,
+        "unique_share": 1.0,
+        "short_outputs": null,
+        "idle_correct": 50,
+        "loaded_correct": 50
+      },
+      "native-long": {
+        "expected": 128,
+        "complete": 128,
+        "mean_string_similarity": 0.48672778366971475,
+        "exact_share": 0.078125,
+        "unique_share": 1.0,
+        "short_outputs": 0,
+        "idle_correct": null,
+        "loaded_correct": null
+      },
+      "forced-long": {
+        "expected": 256,
+        "complete": 256,
+        "mean_string_similarity": 0.5410964577244278,
+        "exact_share": 0.0625,
+        "unique_share": 0.9921875,
+        "short_outputs": 0,
+        "idle_correct": null,
+        "loaded_correct": null
+      }
+    },
+    "canary_passed": false,
+    "canary_occupancy_verified": true,
+    "loads": [
+      {
+        "concurrency": 32,
+        "repeat": 0,
+        "status": "complete",
+        "throughput_tok_s": 3421.8506749160283,
+        "p95_ttft_s": 0.23545098304748535,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 32
+      },
+      {
+        "concurrency": 32,
+        "repeat": 1,
+        "status": "complete",
+        "throughput_tok_s": 3427.2840829166807,
+        "p95_ttft_s": 0.2357640266418457,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 32
+      },
+      {
+        "concurrency": 64,
+        "repeat": 0,
+        "status": "complete",
+        "throughput_tok_s": 4617.051991731054,
+        "p95_ttft_s": 0.1858053207397461,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 64
+      },
+      {
+        "concurrency": 64,
+        "repeat": 1,
+        "status": "complete",
+        "throughput_tok_s": 4617.746350065749,
+        "p95_ttft_s": 0.18536925315856934,
+        "error_rate": 0.0,
+        "minimum_output_tokens": 256,
+        "retained_unexpected_failures": 0,
+        "post_window_shutdown_cancellations": 64
+      }
+    ],
+    "S": 3976.505322025118,
+    "p95_ttft_c64_s": 0.1858053207397461,
+    "rejection_reasons": [
+      "Paired public canary proxy or observed background occupancy failed"
+    ]
+  },
+  "delta": {
+    "gsm8k": 4.094010614101595,
+    "mmlu_pro": 4.662566489361702,
+    "ifeval": 9.057301293900178,
+    "speed_percent": 46.29688601628894
+  },
+  "hardware": {
+    "gpu_index": "0",
+    "gpu_uuid": "GPU-388892d5-afef-7d59-9d54-f7992683e23a",
+    "gpu_name": "NVIDIA GeForce RTX 5070 Ti",
+    "driver": "615.71.09",
+    "memory_total_mib": 16303.0,
+    "compute_capability": "12.0",
+    "target_gpu_match": true,
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "cpu_count": 64,
+    "captured_utc": "2026-10-25T17:33:44.182741+00:00",
+    "host_memory_kib": "MemTotal:       131202620 kB"
+  },
+  "archive_integrity": {
+    "source": "comparison.tar.gz",
+    "archive_bytes": 1873822519,
+    "members": 225164,
+    "regular_files": 189304,
+    "uncompressed_bytes": 7835677510,
+    "gzip_crc_verified": true,
+    "manifest_present": true,
+    "manifest_files": 189303,
+    "missing": [],
+    "extra": [],
+    "hash_mismatches": [],
+    "duplicate_names": [],
+    "unsupported": [],
+    "elapsed_s": 18.242766792071052
+  }
+}

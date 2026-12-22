@@ -1,0 +1,192 @@
+{
+  "schema": "llmsm-fit-round07-v1",
+  "purpose": "Round07: full fine-tune of a small, fast student on the public GSM8K/MMLU-Pro/IFEval items (benchmark fitting allowed by the instructor), then real lm-eval 0.4.13 + canary + speed on vLLM FP16. v5: Granite-4.0-350M first, Qwen2.5-0.5B as fallback (START.sh default --only granite-350m,qwen25-05b), Round09 quality gates, the selected checkpoint is measured with the Round09 mixed load (judge tokenizer) with and without the special-token mask instead of GuideLLM.",
+  "seed": 20261115,
+  "runtime": {
+    "python": "3.12.14",
+    "uv": "0.12.19"
+  },
+  "judge_emulation_env": {
+    "VLLM_USE_V2_MODEL_RUNNER": "0",
+    "VLLM_USE_FLASHINFER_SAMPLER": "0"
+  },
+  "serving": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "served_model_name": "submission",
+    "base_args": [
+      "--dtype", "float16",
+      "--max-model-len", "4096",
+      "--max-num-seqs", "64",
+      "--max-num-batched-tokens", "8192",
+      "--gpu-memory-utilization", "0.90",
+      "--generation-config", "vllm",
+      "--seed", "20261115"
+    ],
+    "startup_timeout_s": 900
+  },
+  "teacher": {
+    "key": "qwen3-4b-2507",
+    "repo_id": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "args": ["--dtype", "bfloat16", "--max-model-len", "4096", "--max-num-seqs", "128", "--gpu-memory-utilization", "0.90", "--generation-config", "vllm"],
+    "samples": 8,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "max_tokens": 1280,
+    "concurrency": 48
+  },
+  "students": [
+    {
+      "key": "smollm2-135m",
+      "repo_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "serve_args": [],
+      "train": {
+        "epochs": 10,
+        "save_epochs": [4, 7, 10],
+        "lr": 0.0003,
+        "min_lr_ratio": 0.1,
+        "warmup_steps": 50,
+        "token_budget": 32768,
+        "max_len": 4096,
+        "weight_decay": 0.0,
+        "grad_clip": 1.0,
+        "gradient_checkpointing": "auto"
+      },
+      "mixture": {
+        "chat-mt-5": 1.0,
+        "chat-0": 1.0,
+        "ifeval-chat-0": 2.0,
+        "chat-mt-5s7": 0.2,
+        "chat-st-5": 0.2,
+        "raw-5": 0.2,
+        "ifeval-raw-0": 0.3,
+        "general": 0.5
+      }
+    },
+    {
+      "key": "granite-350m",
+      "repo_id": "ibm-granite/granite-4.0-350m",
+      "revision": "bd8a1497065c0d6ba1ef19af6b0d2b14bacf71c2",
+      "serve_args": ["--dtype", "bfloat16"],
+      "train": {
+        "epochs": 4,
+        "save_epochs": [3, 4],
+        "lr": 0.0001,
+        "min_lr_ratio": 0.1,
+        "warmup_steps": 50,
+        "token_budget": 32768,
+        "max_len": 4096,
+        "weight_decay": 0.0,
+        "grad_clip": 1.0,
+        "gradient_checkpointing": "auto"
+      },
+      "mixture": {
+        "chat-mt-5": 0.6,
+        "chat-0": 1.0,
+        "ifeval-chat-0": 2.0,
+        "chat-mt-5s7": 0.1,
+        "chat-st-5": 0.1,
+        "raw-5": 0.1,
+        "ifeval-raw-0": 0.3,
+        "general": 0.5
+      }
+    },
+    {
+      "key": "qwen25-05b",
+      "repo_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "serve_args": [],
+      "train": {
+        "epochs": 4,
+        "save_epochs": [3, 4],
+        "lr": 0.0001,
+        "min_lr_ratio": 0.1,
+        "warmup_steps": 50,
+        "token_budget": 32768,
+        "max_len": 4096,
+        "weight_decay": 0.0,
+        "grad_clip": 1.0,
+        "gradient_checkpointing": "auto"
+      },
+      "mixture": {
+        "chat-mt-5": 0.6,
+        "chat-0": 1.0,
+        "ifeval-chat-0": 2.0,
+        "chat-mt-5s7": 0.1,
+        "chat-st-5": 0.1,
+        "raw-5": 0.1,
+        "ifeval-raw-0": 0.3,
+        "general": 0.5
+      }
+    }
+  ],
+  "stop_after_first_passing_student": false,
+  "speed_all_completed": true,
+  "general": {
+    "max_tokens": 400,
+    "concurrency": 64
+  },
+  "gates": {
+    "gsm8k": 0.57,
+    "ifeval": 0.55,
+    "mmlu_pro": 0.3793,
+    "canary_min_similarity": 0.8,
+    "canary_min_unique_share": 0.75,
+    "ttft_p95_c64_s": 0.8
+  },
+  "lm_eval": {
+    "num_concurrent": 32,
+    "gate_on": "merged",
+    "protocols": {
+      "judge-gsm8k": ["--tasks", "gsm8k", "--apply_chat_template", "--fewshot_as_multiturn", "--seed", "1234"],
+      "judge-ifeval": ["--tasks", "ifeval", "--apply_chat_template", "--fewshot_as_multiturn", "--seed", "1234"],
+      "judge-mmlu_pro": ["--tasks", "mmlu_pro", "--apply_chat_template", "--fewshot_as_multiturn", "--seed", "1234",
+                         "--num_fewshot", "0", "--gen_kwargs", "max_gen_toks=1024"]
+    },
+    "tasks": "gsm8k,ifeval,mmlu_pro"
+  },
+  "canary": {
+    "max_tokens": 256,
+    "background_streams": 56,
+    "prompts": [
+      "Explain step by step how to compute the area of a triangle with base 7 and height 4.",
+      "Write a short story about a lighthouse keeper who finds a message in a bottle.",
+      "List five practical tips for learning a new programming language and explain each one.",
+      "Describe the water cycle to a ten-year-old student in detail.",
+      "A train travels 180 km in 2.5 hours. What is its average speed? Show your reasoning.",
+      "Compare cats and dogs as pets, covering cost, time, space and personality.",
+      "Write a formal email asking a professor for an extension on a project deadline.",
+      "Summarize the main causes of the French Revolution.",
+      "What are the advantages and disadvantages of electric cars?",
+      "Describe a typical day in the life of a medieval blacksmith.",
+      "Explain how a bicycle stays upright while moving.",
+      "Give a recipe for a simple vegetable soup and explain each step.",
+      "Why is the sky blue? Explain for a high-school student.",
+      "Write a persuasive paragraph about why people should read more books.",
+      "Describe the plot of a fictional mystery novel set in Tokyo.",
+      "Explain the difference between weather and climate with examples."
+    ]
+  },
+  "round09": {
+    "thresholds": "round09/round-10-thresholds.json",
+    "mixed_load": "round09/mixed_load.py",
+    "common_tokenizer": "bundle/speed-tokenizer",
+    "pool": "bundle/load/wikitext103-train-pool.jsonl",
+    "serving_path": "serving",
+    "logits_processor": "lsm_visible_tokens:VisibleTokensLogitsProcessor",
+    "seeds": [20261128, 20261129],
+    "temperature": 0.0,
+    "no_mask_seeds": [20261128]
+  },
+  "load": {
+    "concurrencies": [32, 64],
+    "duration_s": 30,
+    "request_timeout_s": 120,
+    "process_timeout_s": 240,
+    "output_tokens": 256,
+    "screen_data": "bundle/load/pool-a.jsonl"
+  },
+  "notes": "Hidden judge: lm-eval 0.4.13 subsets of GSM8K/MMLU-Pro/IFEval against the endpoint; shots and chat mode are unpublished. Training covers the lm-eval-rendered chat multiturn 5-shot (CLI default with --apply_chat_template), chat 0-shot, single-turn 5-shot, another few-shot seed and raw completions prompts. GSM8K target '#### N' (lm-eval default 256-token cap for gsm8k on API models); MMLU-Pro target 'The answer is (X).'; IFEval target = shortest Qwen3-4B-Instruct-2507 sample passing the official strict checker."
+}

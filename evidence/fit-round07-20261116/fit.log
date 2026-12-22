@@ -1,0 +1,23 @@
+[2026-11-16T10:37:58Z] installing pinned runtimes (reused if the speed screen already ran on this pod)
+[2026-11-16T10:38:32Z] downloading pinned teacher/student snapshots
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:00,  6.02it/s]Fetching 7 files:  86%|████████▌ | 6/7 [00:00<00:00, 21.29it/s]Fetching 7 files: 100%|██████████| 7/7 [00:03<00:00,  2.23it/s]
+[2026-11-16T10:38:36Z] model ready qwen25-05b: 0.99 GB
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 10 files:  10%|█         | 1/10 [00:00<00:01,  5.71it/s]Fetching 10 files:  50%|█████     | 5/10 [00:00<00:00, 17.12it/s]Fetching 10 files:  70%|███████   | 7/10 [00:00<00:00,  6.63it/s]Fetching 10 files:  80%|████████  | 8/10 [00:20<00:00,  6.63it/s]Fetching 10 files:  90%|█████████ | 9/10 [00:20<00:03,  3.62s/it]Fetching 10 files: 100%|██████████| 10/10 [00:41<00:00,  7.08s/it]Fetching 10 files: 100%|██████████| 10/10 [00:41<00:00,  4.19s/it]
+[2026-11-16T10:39:18Z] model ready qwen3-4b-2507: 8.04 GB
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 12 files:   8%|▊         | 1/12 [00:00<00:01,  7.20it/s]Fetching 12 files:  67%|██████▋   | 8/12 [00:00<00:00, 33.20it/s]Fetching 12 files: 100%|██████████| 12/12 [00:01<00:00,  6.27it/s]Fetching 12 files: 100%|██████████| 12/12 [00:01<00:00,  7.45it/s]
+[2026-11-16T10:39:20Z] model ready smollm2-135m: 0.27 GB
+[2026-11-16T10:39:21Z] teacher Qwen/Qwen3-4B-Instruct-2507: sampling 8+1 responses for 541 IFEval prompts
+[2026-11-16T10:51:59Z] teacher IFEval coverage: 474/541 prompts have a strictly passing response
+[2026-11-16T10:54:30Z] smollm2-135m: self-distilled 857/1500 general answers (others hit the cap)
+[2026-11-16T10:54:36Z] smollm2-135m: training (10 epochs); progress in /workspace/fit_round07/results/train-smollm2-135m.log
+Traceback (most recent call last):
+  File "/workspace/fit_round07/fit.py", line 468, in <module>
+    main()
+  File "/workspace/fit_round07/fit.py", line 443, in main
+    screen.run_logged([str(pythons["server"]), str(HERE / "train.py"), "--model", str(snapshots[key]),
+  File "/workspace/fit_round07/screen.py", line 266, in run_logged
+    raise RuntimeError(f"{command[0]} exited {code}; see {logfile}")
+RuntimeError: /workspace/speed-screen-cache/venv-server/bin/python exited 1; see /workspace/fit_round07/results/train-smollm2-135m.log

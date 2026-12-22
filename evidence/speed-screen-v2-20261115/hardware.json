@@ -1,0 +1,12 @@
+{
+ "captured_utc": "2026-11-15T17:43:43Z",
+ "compute_capability": "12.0",
+ "cpu_count": 64,
+ "cpu_model": "AMD EPYC 7513 32-Core Processor",
+ "driver": "615.71.09",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "mem_total": "MemTotal:       230720128 kB",
+ "memory_total_mib": 16303.0,
+ "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+ "target_gpu_match": true
+}

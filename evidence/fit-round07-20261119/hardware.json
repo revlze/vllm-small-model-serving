@@ -1,0 +1,12 @@
+{
+ "captured_utc": "2026-11-19T20:05:16Z",
+ "compute_capability": "12.0",
+ "cpu_count": 32,
+ "cpu_model": "AMD Ryzen 9 7950X 16-Core Processor",
+ "driver": "595.99.02",
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "mem_total": "MemTotal:       64391920 kB",
+ "memory_total_mib": 16303.0,
+ "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+ "target_gpu_match": true
+}

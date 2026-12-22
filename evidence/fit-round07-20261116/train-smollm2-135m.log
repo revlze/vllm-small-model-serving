@@ -1,0 +1,32 @@
+
+$ /workspace/speed-screen-cache/venv-server/bin/python /workspace/fit_round07/train.py --model /workspace/speed-screen-cache/huggingface/hub/models--HuggingFaceTB--SmolLM2-135M-Instruct/snapshots/12fd25f77366fa6b3b4b768ec3050bf629380bac --spec /workspace/fit_round07/results/work/smollm2-135m/spec.json --train-config /workspace/fit_round07/results/work/smollm2-135m/train-config.json --out /workspace/fit-checkpoints/smollm2-135m --seed 20261115
+{"event": "data", "seconds": 59.3, "sources": {"chat-0": {"rows": 13351, "dropped": 0, "tokens": 3421814, "fraction": 1.0}, "chat-mt-5": {"rows": 13351, "dropped": 0, "tokens": 19464525, "fraction": 1.0}, "chat-mt-5s7": {"rows": 1319, "dropped": 0, "tokens": 1458191, "fraction": 0.2}, "chat-st-5": {"rows": 13351, "dropped": 0, "tokens": 18861958, "fraction": 0.2}, "general": {"rows": 857, "dropped": 0, "tokens": 314030, "fraction": 0.5}, "ifeval-chat-0": {"rows": 474, "dropped": 0, "tokens": 200084, "fraction": 2.0}, "ifeval-raw-0": {"rows": 474, "dropped": 0, "tokens": 185836, "fraction": 0.3}, "raw-5": {"rows": 13351, "dropped": 0, "tokens": 18653940, "fraction": 0.2}}, "utc": "2026-11-16T10:55:38Z"}
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 7240.46it/s]
+{"event": "plan", "steps": 9779, "steps_per_epoch": [976, 977, 979, 981, 977, 976, 977, 978, 981, 977], "tokens_per_epoch": [31242413, 31253402, 31316968, 31390094, 31262187, 31243084, 31263543, 31303849, 31392425, 31267664], "utc": "2026-11-16T10:55:39Z"}
+{"event": "step", "epoch": 1, "step": 50, "steps": 9779, "loss": 0.763, "grad_norm": 2.394, "lr": 0.0003, "tok_s": 20902, "eta_min": 248.2, "utc": "2026-11-16T10:56:55Z"}
+[W1116 10:57:57.582758802 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 1818230784 bytes (free: 425459712, total: 16707092480).
+{"event": "step", "epoch": 1, "step": 100, "steps": 9779, "loss": 0.5574, "grad_norm": 2.405, "lr": 0.0002999831014200477, "tok_s": 22718, "eta_min": 227.2, "utc": "2026-11-16T10:58:00Z"}
+[W1116 10:58:19.662740964 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2126512128 bytes (free: 1333526528, total: 16707092480).
+[W1116 10:58:19.857977355 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2126512128 bytes (free: 576454656, total: 16707092480).
+{"event": "step", "epoch": 1, "step": 150, "steps": 9779, "loss": 0.7261, "grad_norm": 2.978, "lr": 0.000299931023601535, "tok_s": 23549, "eta_min": 218.1, "utc": "2026-11-16T10:59:02Z"}
+{"event": "step", "epoch": 1, "step": 200, "steps": 9779, "loss": 0.6213, "grad_norm": 1.586, "lr": 0.00029984377308138704, "tok_s": 23933, "eta_min": 213.5, "utc": "2026-11-16T11:00:06Z"}
+{"event": "step", "epoch": 1, "step": 250, "steps": 9779, "loss": 0.5917, "grad_norm": 2.863, "lr": 0.0002997213726033468, "tok_s": 24261, "eta_min": 209.5, "utc": "2026-11-16T11:01:08Z"}
+[W1116 11:01:21.330542214 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2214592512 bytes (free: 981204992, total: 16707092480).
+[W1116 11:01:21.527564844 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2214592512 bytes (free: 719060992, total: 16707092480).
+{"event": "step", "epoch": 1, "step": 300, "steps": 9779, "loss": 0.6775, "grad_norm": 2.46, "lr": 0.000299563854073757, "tok_s": 24446, "eta_min": 206.8, "utc": "2026-11-16T11:02:11Z"}
+{"event": "step", "epoch": 1, "step": 350, "steps": 9779, "loss": 0.5438, "grad_norm": 2.02, "lr": 0.0002993712585532433, "tok_s": 24578, "eta_min": 204.6, "utc": "2026-11-16T11:03:14Z"}
+[W1116 11:03:41.426666549 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2143289344 bytes (free: 1648099328, total: 16707092480).
+[W1116 11:03:41.429171578 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 2143289344 bytes (free: 1914437632, total: 16707092480).
+Traceback (most recent call last):
+  File "/workspace/fit_round07/train.py", line 218, in <module>
+    main()
+  File "/workspace/fit_round07/train.py", line 194, in main
+    loss.backward()
+  File "/workspace/speed-screen-cache/venv-server/lib/python3.12/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/workspace/speed-screen-cache/venv-server/lib/python3.12/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/workspace/speed-screen-cache/venv-server/lib/python3.12/site-packages/torch/autograd/graph.py", line 979, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 15.56 GiB of which 1.78 GiB is free. Including non-PyTorch memory, this process has 13.75 GiB memory in use. Of the allocated memory 7.95 GiB is allocated by PyTorch, and 5.51 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

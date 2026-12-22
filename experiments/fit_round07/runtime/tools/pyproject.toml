@@ -1,0 +1,22 @@
+[project]
+name = "llmsm-qwen35-round04-tools"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "guidellm[recommended]==0.7.4",
+    "lm-eval[api,ifeval]==0.4.13",
+    "PyYAML==6.0.2",
+    "nltk==3.9.1",
+    "torch==2.13.0",
+    "transformers==5.17.0",
+    "datasets==4.4.1",
+]
+
+# Evaluation and token counting do not need another CUDA-enabled Torch install.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]

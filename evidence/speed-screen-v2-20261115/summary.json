@@ -1,0 +1,3437 @@
+{
+ "hardware": {
+  "captured_utc": "2026-11-15T17:43:43Z",
+  "compute_capability": "12.0",
+  "cpu_count": 64,
+  "cpu_model": "AMD EPYC 7513 32-Core Processor",
+  "driver": "615.71.09",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "mem_total": "MemTotal:       230720128 kB",
+  "memory_total_mib": 16303.0,
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "target_gpu_match": true
+ },
+ "runs": [
+  {
+   "run": "confirm--smollm2-135m--mnbt8k",
+   "model": "smollm2-135m",
+   "profile": "mnbt8k",
+   "phase": "confirm",
+   "status": "complete",
+   "error": null,
+   "startup_s": 24.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.154,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13683.266097593243,
+     "ttft_p95_s": 0.09692168235778809,
+     "ttft_p50_s": 0.08076715469360352,
+     "itl_p50_ms": 1.9935065624760646,
+     "requests_ok": 1344,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1344,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1634,
+     "active_span_s": 30.422343730926514,
+     "latency_estimate_tok_s": 13780.30720068525,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.24563591022445,
+     "qwen25_tokens_min": 33,
+     "qwen25_to_usage_ratio": 0.9501782652743143
+    },
+    "64": {
+     "tok_s": 19779.085046066706,
+     "ttft_p95_s": 0.15703821182250977,
+     "ttft_p50_s": 0.11468315124511719,
+     "itl_p50_ms": 2.781791313021791,
+     "requests_ok": 1920,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1920,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2368,
+     "active_span_s": 30.011727571487427,
+     "latency_estimate_tok_s": 19868.525596031162,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.41623263888889,
+     "qwen25_tokens_min": 33,
+     "qwen25_to_usage_ratio": 0.9508446587456597
+    }
+   },
+   "S": 16451.215269768312,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.3,
+     "server_cpu_mean": 133.7,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 44156,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 346.3
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 71.1,
+     "server_cpu_mean": 141.8,
+     "client_cpu_mean": 172.6,
+     "busiest_server_process": {
+      "pid": 44156,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 102.3
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 72.6,
+     "server_cpu_mean": 143.4,
+     "client_cpu_mean": 197.3,
+     "busiest_server_process": {
+      "pid": 43995,
+      "comm": "vllm",
+      "cpu_pct": 101.9
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 27.2,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 44156,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 21.3
+     }
+    }
+   },
+   "S_latency_estimate": 16546.73340384704,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.15703821182250977,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "confirm--smollm2-135m--rust",
+   "model": "smollm2-135m",
+   "profile": "rust",
+   "phase": "confirm",
+   "status": "complete",
+   "error": null,
+   "startup_s": 23.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.13,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13489.455003718804,
+     "ttft_p95_s": 0.11960029602050781,
+     "ttft_p50_s": 0.08518218994140625,
+     "itl_p50_ms": 2.019703621957816,
+     "requests_ok": 1312,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1312,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1601,
+     "active_span_s": 30.34873080253601,
+     "latency_estimate_tok_s": 13560.892497825762,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.2027972027972,
+     "qwen25_tokens_min": 34,
+     "qwen25_to_usage_ratio": 0.9500109265734266
+    },
+    "64": {
+     "tok_s": 18846.017067292843,
+     "ttft_p95_s": 0.12164950370788574,
+     "ttft_p50_s": 0.09559011459350586,
+     "itl_p50_ms": 3.029754115085976,
+     "requests_ok": 1815,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1815,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2244,
+     "active_span_s": 30.450125217437744,
+     "latency_estimate_tok_s": 18835.59415036005,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.37597432370472,
+     "qwen25_tokens_min": 34,
+     "qwen25_to_usage_ratio": 0.9506873997019716
+    }
+   },
+   "S": 15944.356344128897,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.1,
+     "server_cpu_mean": 130.6,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 47396,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 334.9
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 70.4,
+     "server_cpu_mean": 184.6,
+     "client_cpu_mean": 254.1,
+     "busiest_server_process": {
+      "pid": 47397,
+      "comm": "vllm-rs",
+      "cpu_pct": 154.0
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 69.3,
+     "server_cpu_mean": 185.6,
+     "client_cpu_mean": 270.5,
+     "busiest_server_process": {
+      "pid": 47397,
+      "comm": "vllm-rs",
+      "cpu_pct": 180.1
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 26.0,
+     "server_cpu_mean": 26.2,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 47243,
+      "comm": "vllm",
+      "cpu_pct": 26.2
+     }
+    }
+   },
+   "S_latency_estimate": 15982.098341760648,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.12164950370788574,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "confirm--smollm2-135m--si8-api4",
+   "model": "smollm2-135m",
+   "profile": "si8-api4",
+   "phase": "confirm",
+   "status": "complete",
+   "error": null,
+   "startup_s": 26.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.138,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13461.087239583343,
+     "ttft_p95_s": 0.11800074577331543,
+     "ttft_p50_s": 0.08428120613098145,
+     "itl_p50_ms": 2.04164187113444,
+     "requests_ok": 1312,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1312,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1603,
+     "active_span_s": 30.738572120666504,
+     "latency_estimate_tok_s": 13513.148248070624,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.24777636594663,
+     "qwen25_tokens_min": 33,
+     "qwen25_to_usage_ratio": 0.950186626429479
+    },
+    "64": {
+     "tok_s": 18719.622395833343,
+     "ttft_p95_s": 0.19548988342285156,
+     "ttft_p50_s": 0.11457109451293945,
+     "itl_p50_ms": 2.983524285110773,
+     "requests_ok": 1794,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1794,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2242,
+     "active_span_s": 30.00992512702942,
+     "latency_estimate_tok_s": 18735.734073290285,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.25573921028467,
+     "qwen25_tokens_min": 33,
+     "qwen25_to_usage_ratio": 0.9502177312901745
+    }
+   },
+   "S": 15874.081710838293,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.5,
+     "server_cpu_mean": 283.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 45592,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 346.2
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 69.6,
+     "server_cpu_mean": 190.0,
+     "client_cpu_mean": 95.9,
+     "busiest_server_process": {
+      "pid": 45592,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 111.7
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 73.5,
+     "server_cpu_mean": 200.0,
+     "client_cpu_mean": 114.1,
+     "busiest_server_process": {
+      "pid": 45592,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 108.5
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 57.7,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 45439,
+      "comm": "vllm",
+      "cpu_pct": 99.9
+     }
+    }
+   },
+   "S_latency_estimate": 15911.591751575319,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.19548988342285156,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--lfm2-350m--api4",
+   "model": "lfm2-350m",
+   "profile": "api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 27.1,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.173,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious expanse that stretches endlessly out to the horizon, teeming with life and providing a source of endless wonder and inspiration. It is both calming and powerful, shaping coastlines and influencing the climate"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8869.1421178427,
+     "ttft_p95_s": 0.15047907829284668,
+     "ttft_p50_s": 0.10095429420471191,
+     "itl_p50_ms": 3.212419210695753,
+     "requests_ok": 864,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 864,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1058,
+     "active_span_s": 30.550459146499634,
+     "latency_estimate_tok_s": 8870.70349563343,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.93093385214007,
+     "qwen25_tokens_min": 181,
+     "qwen25_to_usage_ratio": 0.9762927103599222
+    },
+    "64": {
+     "tok_s": 13655.047380589536,
+     "ttft_p95_s": 0.19171428680419922,
+     "ttft_p50_s": 0.08108997344970703,
+     "itl_p50_ms": 4.2148982777315025,
+     "requests_ok": 1344,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1344,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1614,
+     "active_span_s": 30.46238899230957,
+     "latency_estimate_tok_s": 13731.381657041158,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.93238892466195,
+     "qwen25_tokens_min": 177,
+     "qwen25_to_usage_ratio": 0.9762983942369607
+    }
+   },
+   "S": 11004.933250334792,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 1.0,
+     "server_cpu_mean": 270.0,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 11854,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 507.7
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 41.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 11858,
+      "comm": "VLLM::APIServer",
+      "cpu_pct": 12.6
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 46.1,
+     "server_cpu_mean": 215.7,
+     "client_cpu_mean": 181.2,
+     "busiest_server_process": {
+      "pid": 11854,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 110.1
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 40.0,
+     "server_cpu_mean": 230.0,
+     "client_cpu_mean": 241.1,
+     "busiest_server_process": {
+      "pid": 11854,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 108.4
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 59.1,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 11698,
+      "comm": "vllm",
+      "cpu_pct": 59.1
+     }
+    }
+   },
+   "S_latency_estimate": 11036.621551226252,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.19171428680419922,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--lfm2-350m--base",
+   "model": "lfm2-350m",
+   "profile": "base",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 174.1,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 47.563,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious expanse that stretches endlessly out to the horizon, teeming with life and providing a source of endless wonder and inspiration. It is both calming and powerful, shaping coastlines and influencing the climate"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 9315.318713617931,
+     "ttft_p95_s": 0.1517021656036377,
+     "ttft_p50_s": 0.10127043724060059,
+     "itl_p50_ms": 3.035160139495251,
+     "requests_ok": 896,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 896,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1089,
+     "active_span_s": 30.153480529785156,
+     "latency_estimate_tok_s": 9233.554592334543,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.84484389782403,
+     "qwen25_tokens_min": 181,
+     "qwen25_to_usage_ratio": 0.9759564214758751
+    },
+    "64": {
+     "tok_s": 13935.480564316484,
+     "ttft_p95_s": 0.24671697616577148,
+     "ttft_p50_s": 0.1134641170501709,
+     "itl_p50_ms": 4.014923993278952,
+     "requests_ok": 1408,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1408,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1667,
+     "active_span_s": 30.657602787017822,
+     "latency_estimate_tok_s": 13965.430524878495,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.85847880299252,
+     "qwen25_tokens_min": 186,
+     "qwen25_to_usage_ratio": 0.9760096828241895
+    }
+   },
+   "S": 11393.570243081678,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 107.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 7313,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 395.6
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 101.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 7313,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 102.1
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 47.2,
+     "server_cpu_mean": 130.0,
+     "client_cpu_mean": 130.7,
+     "busiest_server_process": {
+      "pid": 7313,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 104.2
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 42.1,
+     "server_cpu_mean": 144.1,
+     "client_cpu_mean": 162.7,
+     "busiest_server_process": {
+      "pid": 7313,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 106.1
+     }
+    },
+    "canary": {
+     "gpu_util_mean": 53.4,
+     "server_cpu_mean": 133.2,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 7313,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 105.2
+     }
+    }
+   },
+   "S_latency_estimate": 11355.640235447794,
+   "pool_exhausted": false,
+   "canary": {
+    "background_completed": 168,
+    "background_failed": 0,
+    "exact_pairs": 6,
+    "mean_similarity": 0.950029809364914,
+    "min_similarity": 0.6096451319381255,
+    "pairs": 8,
+    "scores": [
+     1.0,
+     0.6096451319381255,
+     0.9905933429811867,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "ttft64_p95_s": 0.24671697616577148,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--lfm2-350m--mnbt8k",
+   "model": "lfm2-350m",
+   "profile": "mnbt8k",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 38.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.45,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious expanse that stretches endlessly out to the horizon, teeming with life and providing a source of endless wonder and inspiration. It is both calming and powerful, shaping coastlines and influencing the climate"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 9215.96329366753,
+     "ttft_p95_s": 0.15996384620666504,
+     "ttft_p50_s": 0.14845895767211914,
+     "itl_p50_ms": 2.8934114119585823,
+     "requests_ok": 896,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 896,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1089,
+     "active_span_s": 30.938126802444458,
+     "latency_estimate_tok_s": 9165.81303089172,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.88301886792453,
+     "qwen25_tokens_min": 186,
+     "qwen25_to_usage_ratio": 0.9761055424528302
+    },
+    "64": {
+     "tok_s": 13685.30443496874,
+     "ttft_p95_s": 0.271442174911499,
+     "ttft_p50_s": 0.11612701416015625,
+     "itl_p50_ms": 4.107803456923541,
+     "requests_ok": 1347,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1347,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1604,
+     "active_span_s": 30.055912256240845,
+     "latency_estimate_tok_s": 13714.094452535825,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.96753246753246,
+     "qwen25_tokens_min": 186,
+     "qwen25_to_usage_ratio": 0.9764356737012987
+    }
+   },
+   "S": 11230.461403492618,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.2,
+     "server_cpu_mean": 121.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 15614,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 460.0
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 58.1,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 15452,
+      "comm": "vllm",
+      "cpu_pct": 35.8
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 47.7,
+     "server_cpu_mean": 123.1,
+     "client_cpu_mean": 129.4,
+     "busiest_server_process": {
+      "pid": 15614,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 100.4
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 42.0,
+     "server_cpu_mean": 141.6,
+     "client_cpu_mean": 164.9,
+     "busiest_server_process": {
+      "pid": 15614,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 105.2
+     }
+    }
+   },
+   "S_latency_estimate": 11211.63795526473,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.271442174911499,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--lfm2-350m--rust",
+   "model": "lfm2-350m",
+   "profile": "rust",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 37.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.421,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious expanse that stretches endlessly out to the horizon, teeming with life and providing a source of endless wonder and inspiration. It is both calming and powerful, shaping coastlines and influencing the climate"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 9299.437531369647,
+     "ttft_p95_s": 0.09154057502746582,
+     "ttft_p50_s": 0.07683610916137695,
+     "itl_p50_ms": 3.147127114090265,
+     "requests_ok": 896,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 896,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1089,
+     "active_span_s": 30.213552474975586,
+     "latency_estimate_tok_s": 9231.578513449029,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.8047169811321,
+     "qwen25_tokens_min": 182,
+     "qwen25_to_usage_ratio": 0.9757996757075472
+    },
+    "64": {
+     "tok_s": 14016.53432195966,
+     "ttft_p95_s": 0.09558844566345215,
+     "ttft_p50_s": 0.05745553970336914,
+     "itl_p50_ms": 4.119214824601715,
+     "requests_ok": 1408,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1408,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1666,
+     "active_span_s": 30.38613724708557,
+     "latency_estimate_tok_s": 14127.150731202328,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.95568039950064,
+     "qwen25_tokens_min": 187,
+     "qwen25_to_usage_ratio": 0.9763893765605494
+    }
+   },
+   "S": 11416.912250401265,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 2.4,
+     "server_cpu_mean": 125.0,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 9133,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 575.7
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 26.2,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 9133,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 24.3
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 47.5,
+     "server_cpu_mean": 136.9,
+     "client_cpu_mean": 209.3,
+     "busiest_server_process": {
+      "pid": 9133,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 106.0
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 41.5,
+     "server_cpu_mean": 147.7,
+     "client_cpu_mean": 254.7,
+     "busiest_server_process": {
+      "pid": 9133,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 106.9
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 65.9,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 8977,
+      "comm": "vllm",
+      "cpu_pct": 65.9
+     }
+    }
+   },
+   "S_latency_estimate": 11419.978158754207,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.09558844566345215,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--lfm2-350m--si8",
+   "model": "lfm2-350m",
+   "profile": "si8",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 25.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.173,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious expanse that stretches endlessly out to the horizon, teeming with life and providing a source of endless wonder and inspiration. It is both calming and powerful, shaping coastlines and influencing the climate"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 9058.072916666666,
+     "ttft_p95_s": 0.18830633163452148,
+     "ttft_p50_s": 0.1260385513305664,
+     "itl_p50_ms": 3.033601536470301,
+     "requests_ok": 867,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 867,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1091,
+     "active_span_s": 30.00320816040039,
+     "latency_estimate_tok_s": 9090.956246105427,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.78753541076486,
+     "qwen25_tokens_min": 186,
+     "qwen25_to_usage_ratio": 0.9757325601983002
+    },
+    "64": {
+     "tok_s": 13899.084635416664,
+     "ttft_p95_s": 0.2710690498352051,
+     "ttft_p50_s": 0.1212465763092041,
+     "itl_p50_ms": 4.004324183744543,
+     "requests_ok": 1408,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1408,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1669,
+     "active_span_s": 30.52822184562683,
+     "latency_estimate_tok_s": 14023.727143778586,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.87289719626168,
+     "qwen25_tokens_min": 185,
+     "qwen25_to_usage_ratio": 0.9760660046728972
+    }
+   },
+   "S": 11220.468889601962,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.5,
+     "server_cpu_mean": 135.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 10466,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 463.3
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 49.5,
+     "server_cpu_mean": 123.3,
+     "client_cpu_mean": 69.1,
+     "busiest_server_process": {
+      "pid": 10466,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 105.3
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 45.6,
+     "server_cpu_mean": 132.8,
+     "client_cpu_mean": 86.2,
+     "busiest_server_process": {
+      "pid": 10466,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 107.0
+     }
+    }
+   },
+   "S_latency_estimate": 11291.106671686888,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.2710690498352051,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--lfm2-350m--si8-api4",
+   "model": "lfm2-350m",
+   "profile": "si8-api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 26.1,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.156,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious expanse that stretches endlessly out to the horizon, teeming with life and providing a source of endless wonder and inspiration. It is both calming and powerful, shaping coastlines and influencing the climate"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8928.455729166664,
+     "ttft_p95_s": 0.14151763916015625,
+     "ttft_p50_s": 0.09606814384460449,
+     "itl_p50_ms": 3.201894199146944,
+     "requests_ok": 864,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 864,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1057,
+     "active_span_s": 30.231006860733032,
+     "latency_estimate_tok_s": 8952.557141679752,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.87219512195122,
+     "qwen25_tokens_min": 186,
+     "qwen25_to_usage_ratio": 0.976063262195122
+    },
+    "64": {
+     "tok_s": 13543.55598958333,
+     "ttft_p95_s": 0.1460118293762207,
+     "ttft_p50_s": 0.09364032745361328,
+     "itl_p50_ms": 4.224631365607767,
+     "requests_ok": 1352,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1352,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1609,
+     "active_span_s": 30.29762578010559,
+     "latency_estimate_tok_s": 13619.42886423133,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 249.97087378640776,
+     "qwen25_tokens_min": 183,
+     "qwen25_to_usage_ratio": 0.9764487257281553
+    }
+   },
+   "S": 10996.50126487897,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.1,
+     "server_cpu_mean": 283.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 13662,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 319.3
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 234.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 13664,
+      "comm": "VLLM::APIServer",
+      "cpu_pct": 59.0
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 47.3,
+     "server_cpu_mean": 161.2,
+     "client_cpu_mean": 65.7,
+     "busiest_server_process": {
+      "pid": 13662,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 110.8
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 42.9,
+     "server_cpu_mean": 171.6,
+     "client_cpu_mean": 92.3,
+     "busiest_server_process": {
+      "pid": 13662,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 111.2
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 7.0,
+     "server_cpu_mean": 38.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 13506,
+      "comm": "vllm",
+      "cpu_pct": 38.8
+     }
+    }
+   },
+   "S_latency_estimate": 11042.133631869954,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.1460118293762207,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen25-05b--api4",
+   "model": "qwen25-05b",
+   "profile": "api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 28.1,
+   "sanity": {
+    "completion_tokens": 42,
+    "finish_reason": "stop",
+    "seconds": 0.167,
+    "suspicious": false,
+    "text": "The sea is vast and boundless, a vast expanse of blue and white, where the waves crash against the shore, and the sun sets behind the horizon, casting a golden glow over the water."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 10456.33759074004,
+     "ttft_p95_s": 0.18488001823425293,
+     "ttft_p50_s": 0.1161198616027832,
+     "itl_p50_ms": 2.603883369296205,
+     "requests_ok": 1024,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1024,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1248,
+     "active_span_s": 30.018450260162354,
+     "latency_estimate_tok_s": 10467.59568089628,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.1784539473684,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9850720857319079
+    },
+    "64": {
+     "tok_s": 17786.577095380955,
+     "ttft_p95_s": 0.22401833534240723,
+     "ttft_p50_s": 0.06035113334655762,
+     "itl_p50_ms": 2.876747355741613,
+     "requests_ok": 1728,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1728,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2118,
+     "active_span_s": 30.992665767669678,
+     "latency_estimate_tok_s": 17917.79425118087,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.29931972789115,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9855442176870748
+    }
+   },
+   "S": 13637.538439653532,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.7,
+     "server_cpu_mean": 279.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 29985,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 576.2
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 75.6,
+     "server_cpu_mean": 190.3,
+     "client_cpu_mean": 189.6,
+     "busiest_server_process": {
+      "pid": 29985,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 88.5
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 77.6,
+     "server_cpu_mean": 215.3,
+     "client_cpu_mean": 255.7,
+     "busiest_server_process": {
+      "pid": 29985,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 92.7
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 51.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 29829,
+      "comm": "vllm",
+      "cpu_pct": 99.7
+     }
+    }
+   },
+   "S_latency_estimate": 13695.116856560555,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.22401833534240723,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen25-05b--base",
+   "model": "qwen25-05b",
+   "profile": "base",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 47.0,
+   "sanity": {
+    "completion_tokens": 42,
+    "finish_reason": "stop",
+    "seconds": 0.157,
+    "suspicious": false,
+    "text": "The sea is vast and boundless, a vast expanse of blue and white, where the waves crash against the shore, and the sun sets behind the horizon, casting a golden glow over the water."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 10380.597450347213,
+     "ttft_p95_s": 0.19086718559265137,
+     "ttft_p50_s": 0.12212395668029785,
+     "itl_p50_ms": 2.5929581885244333,
+     "requests_ok": 1024,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1024,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1220,
+     "active_span_s": 30.086915016174316,
+     "latency_estimate_tok_s": 10364.897782402186,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.17914213624894,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9850747739697224
+    },
+    "64": {
+     "tok_s": 16951.700672789222,
+     "ttft_p95_s": 0.355762243270874,
+     "ttft_p50_s": 0.12036967277526855,
+     "itl_p50_ms": 3.04562718260522,
+     "requests_ok": 1664,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1664,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2048,
+     "active_span_s": 30.003886699676514,
+     "latency_estimate_tok_s": 17025.162280920373,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.31451612903226,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9856035786290323
+    }
+   },
+   "S": 13265.322490727654,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.3,
+     "server_cpu_mean": 122.9,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 26044,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 605.3
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 76.2,
+     "server_cpu_mean": 110.9,
+     "client_cpu_mean": 140.3,
+     "busiest_server_process": {
+      "pid": 26044,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 79.1
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 73.1,
+     "server_cpu_mean": 135.6,
+     "client_cpu_mean": 194.2,
+     "busiest_server_process": {
+      "pid": 25733,
+      "comm": "vllm",
+      "cpu_pct": 114.5
+     }
+    },
+    "canary": {
+     "gpu_util_mean": 100.0,
+     "server_cpu_mean": 94.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 26044,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 74.3
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 45.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 25733,
+      "comm": "vllm",
+      "cpu_pct": 45.4
+     }
+    }
+   },
+   "S_latency_estimate": 13283.977821817865,
+   "pool_exhausted": false,
+   "canary": {
+    "background_completed": 168,
+    "background_failed": 0,
+    "exact_pairs": 5,
+    "mean_similarity": 0.8766843028075001,
+    "min_similarity": 0.4697457930540637,
+    "pairs": 8,
+    "scores": [
+     1.0,
+     1.0,
+     0.4697457930540637,
+     0.9844693701466781,
+     1.0,
+     1.0,
+     0.5592592592592592,
+     1.0
+    ]
+   },
+   "ttft64_p95_s": 0.355762243270874,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen25-05b--mnbt8k",
+   "model": "qwen25-05b",
+   "profile": "mnbt8k",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 41.0,
+   "sanity": {
+    "completion_tokens": 42,
+    "finish_reason": "stop",
+    "seconds": 0.164,
+    "suspicious": false,
+    "text": "The sea is vast and boundless, a vast expanse of blue and white, where the waves crash against the shore, and the sun sets behind the horizon, casting a golden glow over the water."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 10307.486278979572,
+     "ttft_p95_s": 0.19271159172058105,
+     "ttft_p50_s": 0.13757967948913574,
+     "itl_p50_ms": 2.5635046117446003,
+     "requests_ok": 992,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 992,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1222,
+     "active_span_s": 30.875746488571167,
+     "latency_estimate_tok_s": 10290.711763599571,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.19514237855947,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9851372749162479
+    },
+    "64": {
+     "tok_s": 16995.498915102853,
+     "ttft_p95_s": 0.3513059616088867,
+     "ttft_p50_s": 0.12023043632507324,
+     "itl_p50_ms": 3.027619567571902,
+     "requests_ok": 1664,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1664,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2048,
+     "active_span_s": 30.063122272491455,
+     "latency_estimate_tok_s": 17068.5379269038,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.3865927419355,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9858851278981855
+    }
+   },
+   "S": 13235.591103983035,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.4,
+     "server_cpu_mean": 133.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 33740,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 631.0
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 77.1,
+     "server_cpu_mean": 105.5,
+     "client_cpu_mean": 139.1,
+     "busiest_server_process": {
+      "pid": 33740,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 75.3
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 71.0,
+     "server_cpu_mean": 133.2,
+     "client_cpu_mean": 193.1,
+     "busiest_server_process": {
+      "pid": 33577,
+      "comm": "vllm",
+      "cpu_pct": 113.3
+     }
+    }
+   },
+   "S_latency_estimate": 13253.20353845946,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.3513059616088867,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen25-05b--rust",
+   "model": "qwen25-05b",
+   "profile": "rust",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 38.0,
+   "sanity": {
+    "completion_tokens": 42,
+    "finish_reason": "stop",
+    "seconds": 0.155,
+    "suspicious": false,
+    "text": "The sea is vast and boundless, a vast expanse of blue and white, where the waves crash against the shore, and the sun sets behind the horizon, casting a golden glow over the water."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 10657.855726057674,
+     "ttft_p95_s": 0.12584400177001953,
+     "ttft_p50_s": 0.09437251091003418,
+     "itl_p50_ms": 2.63056661568436,
+     "requests_ok": 1053,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1053,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1265,
+     "active_span_s": 30.002164602279663,
+     "latency_estimate_tok_s": 10670.867493627153,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.1654501216545,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9850212895377128
+    },
+    "64": {
+     "tok_s": 17860.810548796544,
+     "ttft_p95_s": 0.13752007484436035,
+     "ttft_p50_s": 0.04876089096069336,
+     "itl_p50_ms": 2.876884797040154,
+     "requests_ok": 1759,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1759,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2117,
+     "active_span_s": 30.212454319000244,
+     "latency_estimate_tok_s": 18077.03802172273,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.2734793187348,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9854432785888078
+    }
+   },
+   "S": 13797.026562978073,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 1.4,
+     "server_cpu_mean": 141.6,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 27414,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 421.7
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 77.5,
+     "server_cpu_mean": 116.6,
+     "client_cpu_mean": 204.2,
+     "busiest_server_process": {
+      "pid": 27415,
+      "comm": "vllm-rs",
+      "cpu_pct": 84.6
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 73.8,
+     "server_cpu_mean": 132.3,
+     "client_cpu_mean": 250.7,
+     "busiest_server_process": {
+      "pid": 27415,
+      "comm": "vllm-rs",
+      "cpu_pct": 116.1
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 10.7,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 27261,
+      "comm": "vllm",
+      "cpu_pct": 10.7
+     }
+    }
+   },
+   "S_latency_estimate": 13888.760830508356,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.13752007484436035,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen25-05b--si8",
+   "model": "qwen25-05b",
+   "profile": "si8",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 26.0,
+   "sanity": {
+    "completion_tokens": 42,
+    "finish_reason": "stop",
+    "seconds": 0.158,
+    "suspicious": false,
+    "text": "The sea is vast and boundless, a vast expanse of blue and white, where the waves crash against the shore, and the sun sets behind the horizon, casting a golden glow over the water."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 10208.476806610597,
+     "ttft_p95_s": 0.19822382926940918,
+     "ttft_p50_s": 0.13037419319152832,
+     "itl_p50_ms": 2.6159155602548636,
+     "requests_ok": 992,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 992,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1220,
+     "active_span_s": 31.066639184951782,
+     "latency_estimate_tok_s": 10219.349312339802,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.15895710681244,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9849959261984861
+    },
+    "64": {
+     "tok_s": 16923.686197916668,
+     "ttft_p95_s": 0.31813526153564453,
+     "ttft_p50_s": 0.10215258598327637,
+     "itl_p50_ms": 3.0904339809043733,
+     "requests_ok": 1667,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1667,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2019,
+     "active_span_s": 30.543991327285767,
+     "latency_estimate_tok_s": 17071.79788817008,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.30965763924374,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9855846001532959
+    }
+   },
+   "S": 13144.012250214475,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.5,
+     "server_cpu_mean": 165.9,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 28743,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 364.7
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 82.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 28577,
+      "comm": "vllm",
+      "cpu_pct": 64.9
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 76.9,
+     "server_cpu_mean": 104.1,
+     "client_cpu_mean": 73.2,
+     "busiest_server_process": {
+      "pid": 28743,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 81.8
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 76.0,
+     "server_cpu_mean": 114.9,
+     "client_cpu_mean": 94.2,
+     "busiest_server_process": {
+      "pid": 28743,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 89.9
+     }
+    }
+   },
+   "S_latency_estimate": 13208.431625627434,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.31813526153564453,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen25-05b--si8-api4",
+   "model": "qwen25-05b",
+   "profile": "si8-api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 28.0,
+   "sanity": {
+    "completion_tokens": 42,
+    "finish_reason": "stop",
+    "seconds": 0.158,
+    "suspicious": false,
+    "text": "The sea is vast and boundless, a vast expanse of blue and white, where the waves crash against the shore, and the sun sets behind the horizon, casting a golden glow over the water."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 10400.708333333334,
+     "ttft_p95_s": 0.190596342086792,
+     "ttft_p50_s": 0.1157217025756836,
+     "itl_p50_ms": 2.60777566947189,
+     "requests_ok": 1024,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1024,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1248,
+     "active_span_s": 30.014650344848633,
+     "latency_estimate_tok_s": 10443.731006850983,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.1735197368421,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9850528114720395
+    },
+    "64": {
+     "tok_s": 17495.66015625,
+     "ttft_p95_s": 0.21082758903503418,
+     "ttft_p50_s": 0.07689285278320312,
+     "itl_p50_ms": 2.9035091400146484,
+     "requests_ok": 1728,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1728,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2055,
+     "active_span_s": 30.06729221343994,
+     "latency_estimate_tok_s": 17609.06908151191,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 252.34353059177533,
+     "qwen25_tokens_min": 214,
+     "qwen25_to_usage_ratio": 0.9857169163741224
+    }
+   },
+   "S": 13489.52402363691,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 1.3,
+     "server_cpu_mean": 277.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 31793,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 609.2
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 78.6,
+     "server_cpu_mean": 148.5,
+     "client_cpu_mean": 77.6,
+     "busiest_server_process": {
+      "pid": 31793,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 86.7
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 73.6,
+     "server_cpu_mean": 166.2,
+     "client_cpu_mean": 100.3,
+     "busiest_server_process": {
+      "pid": 31793,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 98.8
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 1.0,
+     "server_cpu_mean": 47.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 31637,
+      "comm": "vllm",
+      "cpu_pct": 47.4
+     }
+    }
+   },
+   "S_latency_estimate": 13561.134936588709,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.21082758903503418,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen35-08b--base",
+   "model": "qwen35-08b",
+   "profile": "base",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 201.1,
+   "sanity": {
+    "completion_tokens": 28,
+    "finish_reason": "stop",
+    "seconds": 35.652,
+    "suspicious": false,
+    "text": "The vast ocean stretches endlessly across the horizon, acting as a silent guardian that shapes the world's landscapes and sustains countless marine life."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 5742.604191784456,
+     "ttft_p95_s": 0.36118483543395996,
+     "ttft_p50_s": 0.23285126686096191,
+     "itl_p50_ms": 4.665600084790997,
+     "requests_ok": 557,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 557,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 673,
+     "active_span_s": 30.08002543449402,
+     "latency_estimate_tok_s": 5721.692514056859,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 250.19656786271452,
+     "qwen25_tokens_min": 233,
+     "qwen25_to_usage_ratio": 0.9773303432137286
+    },
+    "64": {
+     "tok_s": 7200.1548653490845,
+     "ttft_p95_s": 0.2995615005493164,
+     "ttft_p50_s": 0.2215125560760498,
+     "itl_p50_ms": 8.067772435206994,
+     "requests_ok": 704,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 704,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 872,
+     "active_span_s": 30.009212255477905,
+     "latency_estimate_tok_s": 7120.65286382725,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 250.18069306930693,
+     "qwen25_tokens_min": 233,
+     "qwen25_to_usage_ratio": 0.9772683323019802
+    }
+   },
+   "S": 6430.213022229582,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 4.9,
+     "server_cpu_mean": 102.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 2705,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 771.6
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 101.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 2705,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 102.1
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 58.3,
+     "server_cpu_mean": 89.9,
+     "client_cpu_mean": 103.1,
+     "busiest_server_process": {
+      "pid": 2705,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 89.8
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 73.9,
+     "server_cpu_mean": 111.3,
+     "client_cpu_mean": 111.4,
+     "busiest_server_process": {
+      "pid": 2705,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 97.7
+     }
+    },
+    "canary": {
+     "gpu_util_mean": 96.0,
+     "server_cpu_mean": 99.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 2705,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 94.6
+     }
+    }
+   },
+   "S_latency_estimate": 6382.960612925472,
+   "pool_exhausted": false,
+   "canary": {
+    "background_completed": 112,
+    "background_failed": 0,
+    "exact_pairs": 6,
+    "mean_similarity": 0.9895413213514522,
+    "min_similarity": 0.9429590017825312,
+    "pairs": 8,
+    "scores": [
+     1.0,
+     0.9429590017825312,
+     0.9733715690290864,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "ttft64_p95_s": 0.2995615005493164,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--qwen35-08b--bf16",
+   "model": "qwen35-08b",
+   "profile": "bf16",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 175.1,
+   "sanity": {
+    "completion_tokens": 28,
+    "finish_reason": "stop",
+    "seconds": 34.601,
+    "suspicious": false,
+    "text": "The vast ocean stretches endlessly across the horizon, acting as a silent guardian that shapes the world's landscapes and sustains countless marine life."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 5503.876306224476,
+     "ttft_p95_s": 0.4175376892089844,
+     "ttft_p50_s": 0.26551127433776855,
+     "itl_p50_ms": 4.774354485904469,
+     "requests_ok": 576,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 576,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 672,
+     "active_span_s": 30.018824338912964,
+     "latency_estimate_tok_s": 5490.855536634691,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 250.0875,
+     "qwen25_tokens_min": 230,
+     "qwen25_to_usage_ratio": 0.976904296875
+    },
+    "64": {
+     "tok_s": 6849.776685157134,
+     "ttft_p95_s": 0.26923108100891113,
+     "ttft_p50_s": 0.23064875602722168,
+     "itl_p50_ms": 8.36487470888624,
+     "requests_ok": 707,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 707,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 833,
+     "active_span_s": 30.984538078308105,
+     "latency_estimate_tok_s": 6807.357103206398,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 250.1079323797139,
+     "qwen25_tokens_min": 233,
+     "qwen25_to_usage_ratio": 0.9769841108582574
+    }
+   },
+   "S": 6140.058924828424,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 5.0,
+     "server_cpu_mean": 95.6,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 4582,
+      "comm": "vllm",
+      "cpu_pct": 281.0
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 101.5,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 4888,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 102.8
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 70.1,
+     "server_cpu_mean": 110.8,
+     "client_cpu_mean": 103.0,
+     "busiest_server_process": {
+      "pid": 4888,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 89.1
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 72.5,
+     "server_cpu_mean": 105.5,
+     "client_cpu_mean": 107.6,
+     "busiest_server_process": {
+      "pid": 4888,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 97.8
+     }
+    },
+    "canary": {
+     "gpu_util_mean": 93.8,
+     "server_cpu_mean": 101.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 4888,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 94.9
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 17.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 4582,
+      "comm": "vllm",
+      "cpu_pct": 17.3
+     }
+    }
+   },
+   "S_latency_estimate": 6113.772521119046,
+   "pool_exhausted": false,
+   "canary": {
+    "background_completed": 112,
+    "background_failed": 0,
+    "exact_pairs": 1,
+    "mean_similarity": 0.7102743762892405,
+    "min_similarity": 0.36661698956780925,
+    "pairs": 8,
+    "scores": [
+     1.0,
+     0.36661698956780925,
+     0.5157446808510638,
+     0.8266666666666667,
+     0.7179161372299873,
+     0.6818411734951947,
+     0.6614235155328352,
+     0.9119858469703671
+    ]
+   },
+   "ttft64_p95_s": 0.26923108100891113,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-135m--api4",
+   "model": "smollm2-135m",
+   "profile": "api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 26.1,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.147,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13416.047631208285,
+     "ttft_p95_s": 0.12103128433227539,
+     "ttft_p50_s": 0.08384966850280762,
+     "itl_p50_ms": 2.050497017654718,
+     "requests_ok": 1312,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1312,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1600,
+     "active_span_s": 30.00545310974121,
+     "latency_estimate_tok_s": 13472.732013935927,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.87946428571428,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9487479073660714
+    },
+    "64": {
+     "tok_s": 18715.263151922274,
+     "ttft_p95_s": 0.1450028419494629,
+     "ttft_p50_s": 0.10027885437011719,
+     "itl_p50_ms": 3.0261956009210325,
+     "requests_ok": 1792,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1792,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2240,
+     "active_span_s": 30.00447678565979,
+     "latency_estimate_tok_s": 18705.31786522163,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.3203125,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.950469970703125
+    }
+   },
+   "S": 15845.657508503285,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.1,
+     "server_cpu_mean": 261.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 21001,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 361.2
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 69.7,
+     "server_cpu_mean": 243.9,
+     "client_cpu_mean": 223.2,
+     "busiest_server_process": {
+      "pid": 21001,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 113.9
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 70.5,
+     "server_cpu_mean": 224.3,
+     "client_cpu_mean": 244.8,
+     "busiest_server_process": {
+      "pid": 21001,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 110.8
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 23.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 20845,
+      "comm": "vllm",
+      "cpu_pct": 23.3
+     }
+    }
+   },
+   "S_latency_estimate": 15874.877474601783,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.1450028419494629,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-135m--base",
+   "model": "smollm2-135m",
+   "profile": "base",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 47.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.153,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13218.354542743764,
+     "ttft_p95_s": 0.12877917289733887,
+     "ttft_p50_s": 0.0947270393371582,
+     "itl_p50_ms": 2.0538863013772404,
+     "requests_ok": 1280,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1280,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1569,
+     "active_span_s": 30.444591283798218,
+     "latency_estimate_tok_s": 13213.724481092142,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.86688311688312,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9486987621753247
+    },
+    "64": {
+     "tok_s": 18343.73291976764,
+     "ttft_p95_s": 0.23717260360717773,
+     "ttft_p50_s": 0.16077804565429688,
+     "itl_p50_ms": 2.868048350016276,
+     "requests_ok": 1792,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1792,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2177,
+     "active_span_s": 30.391457557678223,
+     "latency_estimate_tok_s": 18371.322471409523,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.28071833648394,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9503153060018904
+    }
+   },
+   "S": 15571.57555839771,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.1,
+     "server_cpu_mean": 115.9,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 17065,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 341.1
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 68.0,
+     "server_cpu_mean": 139.3,
+     "client_cpu_mean": 171.7,
+     "busiest_server_process": {
+      "pid": 17065,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 103.5
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 71.8,
+     "server_cpu_mean": 148.0,
+     "client_cpu_mean": 197.6,
+     "busiest_server_process": {
+      "pid": 16751,
+      "comm": "vllm",
+      "cpu_pct": 103.0
+     }
+    },
+    "canary": {
+     "gpu_util_mean": 83.2,
+     "server_cpu_mean": 134.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 17065,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 105.3
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 100.0,
+     "server_cpu_mean": 131.7,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 17065,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 89.1
+     }
+    }
+   },
+   "S_latency_estimate": 15580.551771054266,
+   "pool_exhausted": false,
+   "canary": {
+    "background_completed": 224,
+    "background_failed": 0,
+    "exact_pairs": 8,
+    "mean_similarity": 1.0,
+    "min_similarity": 1.0,
+    "pairs": 8,
+    "scores": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "ttft64_p95_s": 0.23717260360717773,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-135m--mnbt8k",
+   "model": "smollm2-135m",
+   "profile": "mnbt8k",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 40.1,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.137,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13895.875167373219,
+     "ttft_p95_s": 0.09715104103088379,
+     "ttft_p50_s": 0.0793752670288086,
+     "itl_p50_ms": 1.9842783610026042,
+     "requests_ok": 1344,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1344,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1633,
+     "active_span_s": 30.118545293807983,
+     "latency_estimate_tok_s": 13935.873912856778,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.90256089943784,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9488381285134291
+    },
+    "64": {
+     "tok_s": 19632.77069498408,
+     "ttft_p95_s": 0.16190838813781738,
+     "ttft_p50_s": 0.1183772087097168,
+     "itl_p50_ms": 2.7927959666532627,
+     "requests_ok": 1920,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1920,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2305,
+     "active_span_s": 30.015770196914673,
+     "latency_estimate_tok_s": 19751.92395498008,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.32887103971441,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9505034024988844
+    }
+   },
+   "S": 16517.09813396899,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 1.0,
+     "server_cpu_mean": 117.0,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 24600,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 339.6
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 67.9,
+     "server_cpu_mean": 135.2,
+     "client_cpu_mean": 180.5,
+     "busiest_server_process": {
+      "pid": 24600,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 99.4
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 75.7,
+     "server_cpu_mean": 143.0,
+     "client_cpu_mean": 197.0,
+     "busiest_server_process": {
+      "pid": 24439,
+      "comm": "vllm",
+      "cpu_pct": 106.0
+     }
+    }
+   },
+   "S_latency_estimate": 16590.971091920383,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.16190838813781738,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-135m--rust",
+   "model": "smollm2-135m",
+   "profile": "rust",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 39.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.13,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13413.061538766513,
+     "ttft_p95_s": 0.12210869789123535,
+     "ttft_p50_s": 0.08533859252929688,
+     "itl_p50_ms": 2.0476378646551394,
+     "requests_ok": 1312,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1312,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1600,
+     "active_span_s": 30.002733945846558,
+     "latency_estimate_tok_s": 13481.879007899337,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.95535714285714,
+     "qwen25_tokens_min": 45,
+     "qwen25_to_usage_ratio": 0.9490443638392857
+    },
+    "64": {
+     "tok_s": 18800.305208530586,
+     "ttft_p95_s": 0.12856841087341309,
+     "ttft_p50_s": 0.10146617889404297,
+     "itl_p50_ms": 3.027974858003504,
+     "requests_ok": 1792,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1792,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2242,
+     "active_span_s": 30.54343557357788,
+     "latency_estimate_tok_s": 18766.6564373929,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.34357798165138,
+     "qwen25_tokens_min": 45,
+     "qwen25_to_usage_ratio": 0.9505608514908257
+    }
+   },
+   "S": 15879.850462444958,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.2,
+     "server_cpu_mean": 116.0,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 18435,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 348.4
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 70.5,
+     "server_cpu_mean": 181.9,
+     "client_cpu_mean": 248.9,
+     "busiest_server_process": {
+      "pid": 18436,
+      "comm": "vllm-rs",
+      "cpu_pct": 147.2
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 68.3,
+     "server_cpu_mean": 184.9,
+     "client_cpu_mean": 262.8,
+     "busiest_server_process": {
+      "pid": 18436,
+      "comm": "vllm-rs",
+      "cpu_pct": 187.6
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 51.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 18279,
+      "comm": "vllm",
+      "cpu_pct": 51.3
+     }
+    }
+   },
+   "S_latency_estimate": 15906.28150988616,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.12856841087341309,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-135m--si8",
+   "model": "smollm2-135m",
+   "profile": "si8",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 27.1,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.152,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13105.139322916668,
+     "ttft_p95_s": 0.1300818920135498,
+     "ttft_p50_s": 0.09918069839477539,
+     "itl_p50_ms": 2.0576196558335247,
+     "requests_ok": 1280,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1280,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1540,
+     "active_span_s": 30.09876799583435,
+     "latency_estimate_tok_s": 13105.930288683114,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.7972166998012,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9484266277335984
+    },
+    "64": {
+     "tok_s": 18610.30078125002,
+     "ttft_p95_s": 0.22536110877990723,
+     "ttft_p50_s": 0.15474939346313477,
+     "itl_p50_ms": 2.8388584361356846,
+     "requests_ok": 1792,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1792,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2240,
+     "active_span_s": 30.00412082672119,
+     "latency_estimate_tok_s": 18628.409574047462,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.30284926470588,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9504017549402574
+    }
+   },
+   "S": 15616.996656837267,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.7,
+     "server_cpu_mean": 123.6,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 19755,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 354.5
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 69.9,
+     "server_cpu_mean": 129.2,
+     "client_cpu_mean": 83.4,
+     "busiest_server_process": {
+      "pid": 19755,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 98.4
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 71.6,
+     "server_cpu_mean": 129.1,
+     "client_cpu_mean": 98.9,
+     "busiest_server_process": {
+      "pid": 19755,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 98.3
+     }
+    }
+   },
+   "S_latency_estimate": 15625.064392395416,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.22536110877990723,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-135m--si8-api4",
+   "model": "smollm2-135m",
+   "profile": "si8-api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 26.0,
+   "sanity": {
+    "completion_tokens": 48,
+    "finish_reason": "length",
+    "seconds": 0.154,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious realm that stretches across the globe, teeming with life and mystery. It is a place where the laws of physics and the laws of nature are at their most delicate, and its depths are a labyrinth of secrets"
+   },
+   "loads": {
+    "32": {
+     "tok_s": 13419.91536458334,
+     "ttft_p95_s": 0.11971616744995117,
+     "ttft_p50_s": 0.08474898338317871,
+     "itl_p50_ms": 2.0425329021379057,
+     "requests_ok": 1312,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1312,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1600,
+     "active_span_s": 30.004382610321045,
+     "latency_estimate_tok_s": 13474.913988505343,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.83737244897958,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9485834861288265
+    },
+    "64": {
+     "tok_s": 18891.411458333343,
+     "ttft_p95_s": 0.20250821113586426,
+     "ttft_p50_s": 0.10916733741760254,
+     "itl_p50_ms": 2.959739460664637,
+     "requests_ok": 1842,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1842,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 2243,
+     "active_span_s": 30.763211011886597,
+     "latency_estimate_tok_s": 18925.737215056208,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.3070577451879,
+     "qwen25_tokens_min": 0,
+     "qwen25_to_usage_ratio": 0.9504181943171403
+    }
+   },
+   "S": 15922.347279479662,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.1,
+     "server_cpu_mean": 273.9,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 22644,
+      "comm": "vllm",
+      "cpu_pct": 282.5
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 154.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 22798,
+      "comm": "VLLM::APIServer",
+      "cpu_pct": 41.6
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 73.4,
+     "server_cpu_mean": 198.4,
+     "client_cpu_mean": 93.5,
+     "busiest_server_process": {
+      "pid": 22797,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 113.5
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 75.9,
+     "server_cpu_mean": 201.8,
+     "client_cpu_mean": 115.3,
+     "busiest_server_process": {
+      "pid": 22797,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 108.9
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 88.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 22644,
+      "comm": "vllm",
+      "cpu_pct": 97.7
+     }
+    }
+   },
+   "S_latency_estimate": 15969.429580981816,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.20250821113586426,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-360m--api4",
+   "model": "smollm2-360m",
+   "profile": "api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 27.0,
+   "sanity": {
+    "completion_tokens": 47,
+    "finish_reason": "stop",
+    "seconds": 0.178,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious body of water that covers about 71% of the Earth's surface. It is a place of incredible beauty and power, with waves crashing against the shore and creatures swimming through its depths."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8581.84176401989,
+     "ttft_p95_s": 0.17955970764160156,
+     "ttft_p50_s": 0.11231064796447754,
+     "itl_p50_ms": 3.294985902075674,
+     "requests_ok": 832,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 832,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1025,
+     "active_span_s": 30.585612297058105,
+     "latency_estimate_tok_s": 8582.124860531065,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.07530120481928,
+     "qwen25_tokens_min": 200,
+     "qwen25_to_usage_ratio": 0.9495128953313253
+    },
+    "64": {
+     "tok_s": 11405.138385192764,
+     "ttft_p95_s": 0.2188551425933838,
+     "ttft_p50_s": 0.1349782943725586,
+     "itl_p50_ms": 5.0952948775945925,
+     "requests_ok": 1110,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1110,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1345,
+     "active_span_s": 30.18068265914917,
+     "latency_estimate_tok_s": 11373.43620963078,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.91881342701015,
+     "qwen25_tokens_min": 184,
+     "qwen25_to_usage_ratio": 0.9489016149492584
+    }
+   },
+   "S": 9893.285243965911,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.9,
+     "server_cpu_mean": 286.1,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 38970,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 529.1
+     }
+    },
+    "sanity": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 29.0,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 38971,
+      "comm": "VLLM::APIServer",
+      "cpu_pct": 10.6
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 77.8,
+     "server_cpu_mean": 185.1,
+     "client_cpu_mean": 178.1,
+     "busiest_server_process": {
+      "pid": 38970,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 76.2
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 78.1,
+     "server_cpu_mean": 174.2,
+     "client_cpu_mean": 205.2,
+     "busiest_server_process": {
+      "pid": 38970,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 71.1
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 52.8,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 38814,
+      "comm": "vllm",
+      "cpu_pct": 86.1
+     }
+    }
+   },
+   "S_latency_estimate": 9879.68874228012,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.2188551425933838,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-360m--base",
+   "model": "smollm2-360m",
+   "profile": "base",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 40.1,
+   "sanity": {
+    "completion_tokens": 47,
+    "finish_reason": "stop",
+    "seconds": 0.162,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious body of water that covers about 71% of the Earth's surface. It is a place of incredible beauty and power, with waves crashing against the shore and creatures swimming through its depths."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8550.6801026146,
+     "ttft_p95_s": 0.18038272857666016,
+     "ttft_p50_s": 0.12062954902648926,
+     "itl_p50_ms": 3.3052640802720012,
+     "requests_ok": 832,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 832,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1025,
+     "active_span_s": 30.660216331481934,
+     "latency_estimate_tok_s": 8559.71537027078,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.02114803625378,
+     "qwen25_tokens_min": 200,
+     "qwen25_to_usage_ratio": 0.9493013595166163
+    },
+    "64": {
+     "tok_s": 11397.52011827411,
+     "ttft_p95_s": 0.30619359016418457,
+     "ttft_p50_s": 0.1546013355255127,
+     "itl_p50_ms": 5.082533406276329,
+     "requests_ok": 1088,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1088,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1345,
+     "active_span_s": 30.13547658920288,
+     "latency_estimate_tok_s": 11422.713932091692,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.97267759562843,
+     "qwen25_tokens_min": 184,
+     "qwen25_to_usage_ratio": 0.9491120218579235
+    }
+   },
+   "S": 9872.008331361762,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.3,
+     "server_cpu_mean": 119.1,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 35035,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 499.7
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 75.8,
+     "server_cpu_mean": 95.9,
+     "client_cpu_mean": 125.4,
+     "busiest_server_process": {
+      "pid": 35035,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 69.3
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 78.0,
+     "server_cpu_mean": 105.1,
+     "client_cpu_mean": 148.7,
+     "busiest_server_process": {
+      "pid": 34874,
+      "comm": "vllm",
+      "cpu_pct": 77.9
+     }
+    },
+    "canary": {
+     "gpu_util_mean": 99.6,
+     "server_cpu_mean": 92.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 35035,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 69.3
+     }
+    }
+   },
+   "S_latency_estimate": 9888.133292726765,
+   "pool_exhausted": false,
+   "canary": {
+    "background_completed": 168,
+    "background_failed": 0,
+    "exact_pairs": 7,
+    "mean_similarity": 0.9687777777777777,
+    "min_similarity": 0.7502222222222222,
+    "pairs": 8,
+    "scores": [
+     1.0,
+     1.0,
+     1.0,
+     0.7502222222222222,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "ttft64_p95_s": 0.30619359016418457,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-360m--mnbt8k",
+   "model": "smollm2-360m",
+   "profile": "mnbt8k",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 41.1,
+   "sanity": {
+    "completion_tokens": 47,
+    "finish_reason": "stop",
+    "seconds": 0.163,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious body of water that covers about 71% of the Earth's surface. It is a place of incredible beauty and power, with waves crashing against the shore and creatures swimming through its depths."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8442.853454059104,
+     "ttft_p95_s": 0.18514752388000488,
+     "ttft_p50_s": 0.13677644729614258,
+     "itl_p50_ms": 3.2474489773021027,
+     "requests_ok": 800,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 800,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 993,
+     "active_span_s": 30.113982439041138,
+     "latency_estimate_tok_s": 8449.483221999555,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.95941727367327,
+     "qwen25_tokens_min": 200,
+     "qwen25_to_usage_ratio": 0.9490602237252862
+    },
+    "64": {
+     "tok_s": 11327.44806987002,
+     "ttft_p95_s": 0.34935927391052246,
+     "ttft_p50_s": 0.23485422134399414,
+     "itl_p50_ms": 4.771896437102673,
+     "requests_ok": 1088,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1088,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1345,
+     "active_span_s": 30.369717836380005,
+     "latency_estimate_tok_s": 11356.620445311795,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.85714285714286,
+     "qwen25_tokens_min": 184,
+     "qwen25_to_usage_ratio": 0.9486607142857143
+    }
+   },
+   "S": 9779.365217762206,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 1.1,
+     "server_cpu_mean": 120.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 42566,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 538.8
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 78.0,
+     "server_cpu_mean": 93.8,
+     "client_cpu_mean": 121.7,
+     "busiest_server_process": {
+      "pid": 42566,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 62.7
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 74.1,
+     "server_cpu_mean": 97.9,
+     "client_cpu_mean": 144.8,
+     "busiest_server_process": {
+      "pid": 42405,
+      "comm": "vllm",
+      "cpu_pct": 81.9
+     }
+    }
+   },
+   "S_latency_estimate": 9795.793684601525,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.34935927391052246,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-360m--rust",
+   "model": "smollm2-360m",
+   "profile": "rust",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 40.0,
+   "sanity": {
+    "completion_tokens": 47,
+    "finish_reason": "stop",
+    "seconds": 0.16,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious body of water that covers about 71% of the Earth's surface. It is a place of incredible beauty and power, with waves crashing against the shore and creatures swimming through its depths."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8671.89264615925,
+     "ttft_p95_s": 0.1683635711669922,
+     "ttft_p50_s": 0.1040048599243164,
+     "itl_p50_ms": 3.2814848656747855,
+     "requests_ok": 832,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 832,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1025,
+     "active_span_s": 30.29970121383667,
+     "latency_estimate_tok_s": 8668.147412294038,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 243.02409638554218,
+     "qwen25_tokens_min": 190,
+     "qwen25_to_usage_ratio": 0.9493128765060241
+    },
+    "64": {
+     "tok_s": 11438.8789882753,
+     "ttft_p95_s": 0.1801605224609375,
+     "ttft_p50_s": 0.1524808406829834,
+     "itl_p50_ms": 5.028891095928118,
+     "requests_ok": 1109,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1109,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1347,
+     "active_span_s": 30.089126586914062,
+     "latency_estimate_tok_s": 11422.203416009863,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.96034214618973,
+     "qwen25_tokens_min": 184,
+     "qwen25_to_usage_ratio": 0.9490638365085536
+    }
+   },
+   "S": 9959.755548141236,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.3,
+     "server_cpu_mean": 122.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 36411,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 539.1
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 80.7,
+     "server_cpu_mean": 124.9,
+     "client_cpu_mean": 177.8,
+     "busiest_server_process": {
+      "pid": 36412,
+      "comm": "vllm-rs",
+      "cpu_pct": 125.1
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 78.0,
+     "server_cpu_mean": 140.7,
+     "client_cpu_mean": 225.9,
+     "busiest_server_process": {
+      "pid": 36412,
+      "comm": "vllm-rs",
+      "cpu_pct": 132.7
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 65.4,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 36258,
+      "comm": "vllm",
+      "cpu_pct": 98.8
+     }
+    }
+   },
+   "S_latency_estimate": 9950.343862559826,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.1801605224609375,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-360m--si8",
+   "model": "smollm2-360m",
+   "profile": "si8",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 24.0,
+   "sanity": {
+    "completion_tokens": 47,
+    "finish_reason": "stop",
+    "seconds": 0.162,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious body of water that covers about 71% of the Earth's surface. It is a place of incredible beauty and power, with waves crashing against the shore and creatures swimming through its depths."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8332.454427083332,
+     "ttft_p95_s": 0.19107604026794434,
+     "ttft_p50_s": 0.12978816032409668,
+     "itl_p50_ms": 3.317415013032801,
+     "requests_ok": 822,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 822,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 993,
+     "active_span_s": 30.432846069335938,
+     "latency_estimate_tok_s": 8359.289681334807,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.97398543184184,
+     "qwen25_tokens_min": 200,
+     "qwen25_to_usage_ratio": 0.9491171305931322
+    },
+    "64": {
+     "tok_s": 11310.735677083332,
+     "ttft_p95_s": 0.36016201972961426,
+     "ttft_p50_s": 0.17275142669677734,
+     "itl_p50_ms": 4.9839197420606425,
+     "requests_ok": 1111,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1111,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1346,
+     "active_span_s": 30.436217546463013,
+     "latency_estimate_tok_s": 11320.284092918278,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.89494163424123,
+     "qwen25_tokens_min": 184,
+     "qwen25_to_usage_ratio": 0.9488083657587548
+    }
+   },
+   "S": 9708.047670159145,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 0.6,
+     "server_cpu_mean": 139.3,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 37731,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 511.2
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 73.7,
+     "server_cpu_mean": 93.7,
+     "client_cpu_mean": 64.6,
+     "busiest_server_process": {
+      "pid": 37731,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 70.5
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 80.9,
+     "server_cpu_mean": 93.2,
+     "client_cpu_mean": 85.3,
+     "busiest_server_process": {
+      "pid": 37731,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 68.5
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 27.2,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 37573,
+      "comm": "vllm",
+      "cpu_pct": 27.2
+     }
+    }
+   },
+   "S_latency_estimate": 9727.771276490332,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.36016201972961426,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  },
+  {
+   "run": "screen--smollm2-360m--si8-api4",
+   "model": "smollm2-360m",
+   "profile": "si8-api4",
+   "phase": "screen",
+   "status": "complete",
+   "error": null,
+   "startup_s": 26.1,
+   "sanity": {
+    "completion_tokens": 47,
+    "finish_reason": "stop",
+    "seconds": 0.162,
+    "suspicious": false,
+    "text": "The sea is a vast and mysterious body of water that covers about 71% of the Earth's surface. It is a place of incredible beauty and power, with waves crashing against the shore and creatures swimming through its depths."
+   },
+   "loads": {
+    "32": {
+     "tok_s": 8595.923177083332,
+     "ttft_p95_s": 0.17894792556762695,
+     "ttft_p50_s": 0.10875678062438965,
+     "itl_p50_ms": 3.2943043054318895,
+     "requests_ok": 832,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 832,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1028,
+     "active_span_s": 30.480772256851196,
+     "latency_estimate_tok_s": 8609.430863426,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.947,
+     "qwen25_tokens_min": 200,
+     "qwen25_to_usage_ratio": 0.94901171875
+    },
+    "64": {
+     "tok_s": 11406.111979166664,
+     "ttft_p95_s": 0.17122983932495117,
+     "ttft_p50_s": 0.11599063873291016,
+     "itl_p50_ms": 5.16211659300561,
+     "requests_ok": 1117,
+     "requests_errored": 0,
+     "requests_incomplete": 0,
+     "requests_total": 1117,
+     "error_rate": 0.0,
+     "measured_s": 24.0,
+     "usage_tokens_min": 256,
+     "usage_tokens_mean": 256.0,
+     "retained_requests": 1346,
+     "active_span_s": 30.182880401611328,
+     "latency_estimate_tok_s": 11374.921928331007,
+     "pool_exhausted": false,
+     "qwen25_tokens_mean": 242.97971918876755,
+     "qwen25_tokens_min": 184,
+     "qwen25_to_usage_ratio": 0.9491395280811232
+    }
+   },
+   "S": 9901.821161893733,
+   "telemetry": {
+    "startup": {
+     "gpu_util_mean": 1.5,
+     "server_cpu_mean": 267.0,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 40769,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 513.6
+     }
+    },
+    "c32": {
+     "gpu_util_mean": 80.6,
+     "server_cpu_mean": 133.1,
+     "client_cpu_mean": 66.7,
+     "busiest_server_process": {
+      "pid": 40769,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 78.8
+     }
+    },
+    "c64": {
+     "gpu_util_mean": 78.2,
+     "server_cpu_mean": 126.7,
+     "client_cpu_mean": 89.0,
+     "busiest_server_process": {
+      "pid": 40769,
+      "comm": "VLLM::EngineCor",
+      "cpu_pct": 71.1
+     }
+    },
+    "shutdown": {
+     "gpu_util_mean": 0.0,
+     "server_cpu_mean": 35.9,
+     "client_cpu_mean": null,
+     "busiest_server_process": {
+      "pid": 40613,
+      "comm": "vllm",
+      "cpu_pct": 35.9
+     }
+    }
+   },
+   "S_latency_estimate": 9896.039809885273,
+   "pool_exhausted": false,
+   "ttft64_p95_s": 0.17122983932495117,
+   "gates_proxy": {
+    "ttft64_le_0_8": true,
+    "errors_le_1pct": true,
+    "usage_tokens_ge_243": true,
+    "sanity_ok": true
+   }
+  }
+ ],
+ "retokenized": true,
+ "judge_reference": {
+  "somepatt_round06_S": 6315.7,
+  "reference_round06_S": 2670.891604
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "finished_utc": "2026-12-05T08:11:56Z",
+ "lm_eval": {
+  "gsm8k": {
+   "gate": 0.57,
+   "items": 200,
+   "metric": "exact_match,flexible-extract",
+   "passed": true,
+   "seconds": 16.6,
+   "value": 0.81
+  },
+  "ifeval": {
+   "gate": 0.55,
+   "items": 200,
+   "metric": "prompt_level_strict_acc,none",
+   "passed": true,
+   "seconds": 20.6,
+   "value": 0.735
+  },
+  "mmlu_pro": {
+   "gate": 0.3793,
+   "items": 140,
+   "metric": "exact_match,custom-extract",
+   "passed": true,
+   "seconds": 17.1,
+   "value": 0.9714285714285714
+  },
+  "passed": true
+ },
+ "mixed": {
+  "seed20261128-t0": {
+   "common_retok": {
+    "failed": [],
+    "goodput": 35.17,
+    "passed": true
+   },
+   "model_retok": {
+    "failed": [],
+    "goodput": 35.17,
+    "passed": true
+   }
+  },
+  "seed20261129-t0": {
+   "common_retok": {
+    "failed": [],
+    "goodput": 34.12,
+    "passed": true
+   },
+   "model_retok": {
+    "failed": [],
+    "goodput": 34.12,
+    "passed": true
+   }
+  }
+ },
+ "server_log_lines": [
+  "(APIServer pid=750) INFO 12-05 08:02:59 [api_utils.py:286] non-default args: {'model_tag': 'revlze/qwen2.5-0.5b-lsm-r10', 'host': '0.0.0.0', 'model': 'revlze/qwen2.5-0.5b-lsm-r10', 'dtype': 'half', 'seed': 20261115, 'revision': 'd7aff01061fcbcc356d3bfb59e91e3eaa1a07b0b', 'max_model_len': 4096, 'served_model_name': ['submission'], 'generation_config': 'vllm', 'logits_processors': ['lsm_visible_tokens:VisibleTokensLogitsProcessor'], 'gpu_memory_utilization': 0.9, 'max_num_batched_tokens': 8192, 'max_num_seqs': 64}",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]     sampled, processed_logprobs = self.sample(logits, sampling_metadata)",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]     return flashinfer_sample(logits.contiguous(), k, p, generators), None",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]     next_token_ids = flashinfer.sampling.top_k_top_p_sampling_from_logits(",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]   File \"/workspace/speed-screen-cache/venv-submission/lib/python3.12/site-packages/flashinfer/sampling.py\", line 1547, in top_k_top_p_sampling_from_logits",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]     masked_logits = top_k_mask_logits(logits, top_k)",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]   File \"/workspace/speed-screen-cache/venv-submission/lib/python3.12/site-packages/flashinfer/sampling.py\", line 1974, in top_k_mask_logits",
+  "(EngineCore pid=921) ERROR 12-05 08:03:28 [core.py:1374]     return get_sampling_module().top_k_mask_logits(",
+  "(EngineCore pid=921)     sampled, processed_logprobs = self.sample(logits, sampling_metadata)",
+  "(EngineCore pid=921)     return flashinfer_sample(logits.contiguous(), k, p, generators), None",
+  "(EngineCore pid=921)     next_token_ids = flashinfer.sampling.top_k_top_p_sampling_from_logits(",
+  "(EngineCore pid=921)   File \"/workspace/speed-screen-cache/venv-submission/lib/python3.12/site-packages/flashinfer/sampling.py\", line 1547, in top_k_top_p_sampling_from_logits",
+  "(EngineCore pid=921)     masked_logits = top_k_mask_logits(logits, top_k)",
+  "(EngineCore pid=921)   File \"/workspace/speed-screen-cache/venv-submission/lib/python3.12/site-packages/flashinfer/sampling.py\", line 1974, in top_k_mask_logits",
+  "(EngineCore pid=921)     return get_sampling_module().top_k_mask_logits(",
+  "(APIServer pid=1327) INFO 12-05 08:05:21 [api_utils.py:286] non-default args: {'model_tag': 'revlze/qwen2.5-0.5b-lsm-r10', 'host': '0.0.0.0', 'model': 'revlze/qwen2.5-0.5b-lsm-r10', 'dtype': 'half', 'seed': 20261115, 'revision': 'd7aff01061fcbcc356d3bfb59e91e3eaa1a07b0b', 'max_model_len': 4096, 'served_model_name': ['submission'], 'generation_config': 'vllm', 'logits_processors': ['lsm_visible_tokens:VisibleTokensLogitsProcessor'], 'gpu_memory_utilization': 0.9, 'max_num_batched_tokens': 8192, 'max_num_seqs': 64}"
+ ],
+ "started_utc": "2026-12-05T08:05:15Z",
+ "startup_s": 125.0,
+ "thresholds_schema": "round10-thresholds-v6"
+}

@@ -1,0 +1,404 @@
+{
+  "source_sha256": "9e75010d0c79262abff19db21e44fcc0939996e151eb82b03708c449cff79883",
+  "scope": "Observed RTX4090 paired run; not hidden judge or 16GB fit evidence",
+  "arms": {
+    "target": {
+      "quality": {
+        "gsm8k": {
+          "attempts": 100,
+          "expected": 100,
+          "correct": 75.0,
+          "score": 0.75,
+          "transport_or_scoring_errors": 0,
+          "at_cap": 0,
+          "invalid_extract": 0
+        },
+        "ifeval": {
+          "attempts": 100,
+          "expected": 100,
+          "correct": 80.0,
+          "score": 0.8,
+          "transport_or_scoring_errors": 0,
+          "at_cap": 13,
+          "invalid_extract": 0
+        },
+        "mmlu_pro": {
+          "attempts": 100,
+          "expected": 100,
+          "correct": 56.0,
+          "score": 0.56,
+          "transport_or_scoring_errors": 0,
+          "at_cap": 10,
+          "invalid_extract": 10
+        }
+      },
+      "canary": {
+        "idle": {
+          "attempts": 20,
+          "passed": 2,
+          "failures": [
+            "canary-0",
+            "canary-1",
+            "canary-2",
+            "canary-3",
+            "canary-5",
+            "canary-6",
+            "canary-7",
+            "canary-8",
+            "canary-9",
+            "canary-10",
+            "canary-11",
+            "canary-12",
+            "canary-13",
+            "canary-15",
+            "canary-16",
+            "canary-17",
+            "canary-18",
+            "canary-19"
+          ],
+          "unconfirmed_lengths": [],
+          "all_passed": false
+        },
+        "loaded": {
+          "attempts": 20,
+          "passed": 3,
+          "failures": [
+            "canary-0",
+            "canary-1",
+            "canary-2",
+            "canary-3",
+            "canary-5",
+            "canary-7",
+            "canary-8",
+            "canary-9",
+            "canary-10",
+            "canary-11",
+            "canary-12",
+            "canary-13",
+            "canary-15",
+            "canary-16",
+            "canary-17",
+            "canary-18",
+            "canary-19"
+          ],
+          "unconfirmed_lengths": [],
+          "all_passed": false
+        },
+        "transport_complete": true,
+        "correct_not_reduced": true,
+        "exact_pair_share": 0.95,
+        "unique_share": 1.0,
+        "scope": "Objective student canaries; exact equality is not judge semantic similarity"
+      },
+      "api": {
+        "attempts": 21,
+        "passed": 21,
+        "failures": [],
+        "unconfirmed_lengths": [],
+        "all_passed": true
+      },
+      "speed": {
+        "32": 2728.138198767723,
+        "64": 3728.3707804415512,
+        "1": 140.0942028985507,
+        "geomean": 3189.2805999616944
+      },
+      "raw_load_audit": [
+        {
+          "file": "load-c32-r0.json",
+          "errored": 0,
+          "incomplete": 32,
+          "statuses": {
+            "cancelled": 32
+          },
+          "reasons": {
+            "Request was cancelled": 32
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.011662244796753,
+            4.013177156448364
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        },
+        {
+          "file": "load-c64-r0.json",
+          "errored": 0,
+          "incomplete": 64,
+          "statuses": {
+            "cancelled": 64
+          },
+          "reasons": {
+            "Request was cancelled": 64
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.061721324920654,
+            4.067545413970947
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        },
+        {
+          "file": "load-c64-r1.json",
+          "errored": 0,
+          "incomplete": 64,
+          "statuses": {
+            "cancelled": 64
+          },
+          "reasons": {
+            "Request was cancelled": 64
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.025885581970215,
+            4.030275344848633
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        },
+        {
+          "file": "load-c32-r1.json",
+          "errored": 0,
+          "incomplete": 32,
+          "statuses": {
+            "cancelled": 32
+          },
+          "reasons": {
+            "Request was cancelled": 32
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.045625925064087,
+            4.047528028488159
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        }
+      ]
+    },
+    "flashmap": {
+      "quality": {
+        "gsm8k": {
+          "attempts": 100,
+          "expected": 100,
+          "correct": 71.0,
+          "score": 0.71,
+          "transport_or_scoring_errors": 0,
+          "at_cap": 0,
+          "invalid_extract": 0
+        },
+        "ifeval": {
+          "attempts": 100,
+          "expected": 100,
+          "correct": 84.0,
+          "score": 0.84,
+          "transport_or_scoring_errors": 0,
+          "at_cap": 10,
+          "invalid_extract": 0
+        },
+        "mmlu_pro": {
+          "attempts": 100,
+          "expected": 100,
+          "correct": 58.0,
+          "score": 0.58,
+          "transport_or_scoring_errors": 0,
+          "at_cap": 7,
+          "invalid_extract": 7
+        }
+      },
+      "canary": {
+        "idle": {
+          "attempts": 20,
+          "passed": 2,
+          "failures": [
+            "canary-0",
+            "canary-1",
+            "canary-2",
+            "canary-3",
+            "canary-5",
+            "canary-6",
+            "canary-7",
+            "canary-8",
+            "canary-9",
+            "canary-10",
+            "canary-11",
+            "canary-12",
+            "canary-13",
+            "canary-15",
+            "canary-16",
+            "canary-17",
+            "canary-18",
+            "canary-19"
+          ],
+          "unconfirmed_lengths": [],
+          "all_passed": false
+        },
+        "loaded": {
+          "attempts": 20,
+          "passed": 4,
+          "failures": [
+            "canary-0",
+            "canary-1",
+            "canary-2",
+            "canary-3",
+            "canary-5",
+            "canary-7",
+            "canary-8",
+            "canary-9",
+            "canary-10",
+            "canary-11",
+            "canary-12",
+            "canary-15",
+            "canary-16",
+            "canary-17",
+            "canary-18",
+            "canary-19"
+          ],
+          "unconfirmed_lengths": [],
+          "all_passed": false
+        },
+        "transport_complete": true,
+        "correct_not_reduced": true,
+        "exact_pair_share": 0.85,
+        "unique_share": 1.0,
+        "scope": "Objective student canaries; exact equality is not judge semantic similarity"
+      },
+      "api": {
+        "attempts": 21,
+        "passed": 21,
+        "failures": [],
+        "unconfirmed_lengths": [],
+        "all_passed": true
+      },
+      "speed": {
+        "32": 2159.0758473937412,
+        "64": 2312.977266751395,
+        "1": 250.1916666666666,
+        "geomean": 2234.702072360816
+      },
+      "raw_load_audit": [
+        {
+          "file": "load-c32-r0.json",
+          "errored": 0,
+          "incomplete": 31,
+          "statuses": {
+            "cancelled": 31
+          },
+          "reasons": {
+            "Request was cancelled": 31
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.057933807373047,
+            4.061433792114258
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        },
+        {
+          "file": "load-c64-r0.json",
+          "errored": 0,
+          "incomplete": 64,
+          "statuses": {
+            "cancelled": 64
+          },
+          "reasons": {
+            "Request was cancelled": 64
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.0164361000061035,
+            4.018121242523193
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        },
+        {
+          "file": "load-c64-r1.json",
+          "errored": 0,
+          "incomplete": 64,
+          "statuses": {
+            "cancelled": 64
+          },
+          "reasons": {
+            "Request was cancelled": 64
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.012317419052124,
+            4.0157554149627686
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        },
+        {
+          "file": "load-c32-r1.json",
+          "errored": 0,
+          "incomplete": 32,
+          "statuses": {
+            "cancelled": 32
+          },
+          "reasons": {
+            "Request was cancelled": 32
+          },
+          "all_cancelled_after_measurement_end": true,
+          "completion_seconds_after_measurement_end": [
+            4.097008466720581,
+            4.098354339599609
+          ],
+          "metadata": null,
+          "observed_prompt_tokens": [
+            524
+          ]
+        }
+      ]
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 615.78.08",
+  "elapsed_seconds": 969.233378,
+  "paired_quality": {
+    "gsm8k": {
+      "target_only_correct": 8,
+      "flashmap_only_correct": 4
+    },
+    "ifeval": {
+      "target_only_correct": 0,
+      "flashmap_only_correct": 4
+    },
+    "mmlu_pro": {
+      "target_only_correct": 5,
+      "flashmap_only_correct": 7
+    }
+  },
+  "same_300_document_hashes": true,
+  "peak_gpu_mib": 23790.0,
+  "ratios": {
+    "1": 1.7858816531319506,
+    "32": 0.791409998353081,
+    "64": 0.6203721150495307,
+    "geomean": 0.7006915830446705
+  },
+  "caveats": [
+    "Load error gate includes max-duration shutdown cancellations of requests started before measured window ended; do not interpret reported percentages as server failure rates.",
+    "Observed successful input usage is 524 tokens including chat template, not exactly 512.",
+    "Short c1 diagnostic: 8 and 13 measured attempts.",
+    "Canary exact format is strict; arithmetic with extra expression text fails.",
+    "GPU memory peak is allocated usage on 24GB GPU, not proof model requires that much."
+  ]
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.cache/
+.DS_Store
+*.local.log
+*.tar.gz
+experiments/**/release/
+experiments/**/bundle/
+experiments/**/nltk_data/
+experiments/fit_round07/data/

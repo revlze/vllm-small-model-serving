@@ -1,0 +1,115 @@
+{
+ "schema": "llmsm-round09-check-v1",
+ "purpose": "Round 10 pre-check of the live submission on the RTX 5070 Ti with the judge's method: judge path (prepare.sh/serve.sh), mixed 512/1536 load on both public seeds at temperature 0, lm-eval per task on subsets of the judge's sizes.",
+ "thresholds": "round-10-thresholds.json",
+ "thresholds_schema": "round10-thresholds-v6",
+ "thresholds_source": "https://levshaazz.github.io/llm-serving-mastery/downloads/round-10-thresholds.json (fetched 2026-12-05, sha256 a8ba6907a2ace52d9b26c8fa9fcc4030347c3711689d60120024dcd1048d15a1)",
+ "runtime": {
+  "python": "3.12.14",
+  "uv": "0.12.19"
+ },
+ "seeds": [
+  20261128,
+  20261129
+ ],
+ "temperatures": [
+  0.0
+ ],
+ "pool": "bundle/load/wikitext103-train-pool.jsonl",
+ "common_tokenizer": "bundle/speed-tokenizer",
+ "startup_timeout_s": 900,
+ "lm_eval": {
+  "num_concurrent": 32,
+  "subset_seed": 20261205,
+  "tasks": {
+   "gsm8k": {
+    "pick": {
+     "gsm8k": [
+      1319,
+      200
+     ]
+    },
+    "args": [],
+    "metric": "exact_match,flexible-extract"
+   },
+   "ifeval": {
+    "pick": {
+     "ifeval": [
+      541,
+      200
+     ]
+    },
+    "args": [],
+    "metric": "prompt_level_strict_acc,none"
+   },
+   "mmlu_pro": {
+    "pick": {
+     "mmlu_pro_biology": [
+      300,
+      10
+     ],
+     "mmlu_pro_business": [
+      300,
+      10
+     ],
+     "mmlu_pro_chemistry": [
+      300,
+      10
+     ],
+     "mmlu_pro_computer_science": [
+      300,
+      10
+     ],
+     "mmlu_pro_economics": [
+      300,
+      10
+     ],
+     "mmlu_pro_engineering": [
+      300,
+      10
+     ],
+     "mmlu_pro_health": [
+      300,
+      10
+     ],
+     "mmlu_pro_history": [
+      300,
+      10
+     ],
+     "mmlu_pro_law": [
+      300,
+      10
+     ],
+     "mmlu_pro_math": [
+      300,
+      10
+     ],
+     "mmlu_pro_other": [
+      300,
+      10
+     ],
+     "mmlu_pro_philosophy": [
+      300,
+      10
+     ],
+     "mmlu_pro_physics": [
+      300,
+      10
+     ],
+     "mmlu_pro_psychology": [
+      300,
+      10
+     ]
+    },
+    "args": [
+     "--num_fewshot",
+     "0",
+     "--gen_kwargs",
+     "max_gen_toks=1024"
+    ],
+    "metric": "exact_match,custom-extract"
+   }
+  }
+ },
+ "notes": "round-09-10-reproduction.json (2026-12-05), SHA-256 cd7c8c14f0427fe6e5e99b23814004e1d35a6af7a897793dc5917a1b92c52629. mixed.input.construction and mixed.input.request_mix use the local seeds above. quality.local_draw uses subset_seed, with mmlu_pro.pick in published subject order. The lm-eval CLI seed is 1234."
+}

@@ -1,0 +1,6 @@
+{
+ "items": 200,
+ "metric": "exact_match,flexible-extract",
+ "seconds": 16.6,
+ "value": 0.81
+}

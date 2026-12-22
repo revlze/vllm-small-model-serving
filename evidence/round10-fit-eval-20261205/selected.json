@@ -1,0 +1,4 @@
+{
+ "checkpoint": "/workspace/fit-checkpoints/qwen25-05b/ckpt-e04",
+ "student": "qwen25-05b"
+}
